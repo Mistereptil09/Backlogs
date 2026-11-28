@@ -1,0 +1,1927 @@
+{
+  "count": 51,
+  "next": "https://api.rawg.io/api/platforms?page=2&page_size=50",
+  "previous": null,
+  "results": [
+    {
+      "id": 4,
+      "name": "PC",
+      "slug": "pc",
+      "games_count": 563163,
+      "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3498,
+          "slug": "grand-theft-auto-v",
+          "name": "Grand Theft Auto V",
+          "added": 22781
+        },
+        {
+          "id": 3328,
+          "slug": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "added": 22409
+        },
+        {
+          "id": 4200,
+          "slug": "portal-2",
+          "name": "Portal 2",
+          "added": 20999
+        },
+        {
+          "id": 4291,
+          "slug": "counter-strike-global-offensive",
+          "name": "Counter-Strike: Global Offensive",
+          "added": 18400
+        },
+        {
+          "id": 13536,
+          "slug": "portal",
+          "name": "Portal",
+          "added": 17904
+        },
+        {
+          "id": 5286,
+          "slug": "tomb-raider",
+          "name": "Tomb Raider",
+          "added": 17886
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "name": "PlayStation 5",
+      "slug": "playstation5",
+      "games_count": 1581,
+      "image_background": "https://media.rawg.io/media/games/f24/f2493ea338fe7bd3c7d73750a85a0959.jpeg",
+      "image": null,
+      "year_start": 2020,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3498,
+          "slug": "grand-theft-auto-v",
+          "name": "Grand Theft Auto V",
+          "added": 22781
+        },
+        {
+          "id": 3328,
+          "slug": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "added": 22409
+        },
+        {
+          "id": 5679,
+          "slug": "the-elder-scrolls-v-skyrim",
+          "name": "The Elder Scrolls V: Skyrim",
+          "added": 16989
+        },
+        {
+          "id": 32,
+          "slug": "destiny-2",
+          "name": "Destiny 2",
+          "added": 14603
+        },
+        {
+          "id": 3070,
+          "slug": "fallout-4",
+          "name": "Fallout 4",
+          "added": 14364
+        },
+        {
+          "id": 41494,
+          "slug": "cyberpunk-2077",
+          "name": "Cyberpunk 2077",
+          "added": 14092
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "PlayStation 4",
+      "slug": "playstation4",
+      "games_count": 7077,
+      "image_background": "https://media.rawg.io/media/games/b7d/b7d3f1715fa8381a4e780173a197a615.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3498,
+          "slug": "grand-theft-auto-v",
+          "name": "Grand Theft Auto V",
+          "added": 22781
+        },
+        {
+          "id": 3328,
+          "slug": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "added": 22409
+        },
+        {
+          "id": 28,
+          "slug": "red-dead-redemption-2",
+          "name": "Red Dead Redemption 2",
+          "added": 17086
+        },
+        {
+          "id": 5679,
+          "slug": "the-elder-scrolls-v-skyrim",
+          "name": "The Elder Scrolls V: Skyrim",
+          "added": 16989
+        },
+        {
+          "id": 4062,
+          "slug": "bioshock-infinite",
+          "name": "BioShock Infinite",
+          "added": 16175
+        },
+        {
+          "id": 3439,
+          "slug": "life-is-strange-episode-1-2",
+          "name": "Life is Strange",
+          "added": 15965
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Xbox One",
+      "slug": "xbox-one",
+      "games_count": 5752,
+      "image_background": "https://media.rawg.io/media/games/73e/73eecb8909e0c39fb246f457b5d6cbbe.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3498,
+          "slug": "grand-theft-auto-v",
+          "name": "Grand Theft Auto V",
+          "added": 22781
+        },
+        {
+          "id": 3328,
+          "slug": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "added": 22409
+        },
+        {
+          "id": 4200,
+          "slug": "portal-2",
+          "name": "Portal 2",
+          "added": 20999
+        },
+        {
+          "id": 28,
+          "slug": "red-dead-redemption-2",
+          "name": "Red Dead Redemption 2",
+          "added": 17086
+        },
+        {
+          "id": 5679,
+          "slug": "the-elder-scrolls-v-skyrim",
+          "name": "The Elder Scrolls V: Skyrim",
+          "added": 16989
+        },
+        {
+          "id": 4062,
+          "slug": "bioshock-infinite",
+          "name": "BioShock Infinite",
+          "added": 16175
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "name": "Xbox Series S/X",
+      "slug": "xbox-series-x",
+      "games_count": 1309,
+      "image_background": "https://media.rawg.io/media/games/eb5/eb514db62d397c64288160d5bd8fd67a.jpg",
+      "image": null,
+      "year_start": 2020,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3498,
+          "slug": "grand-theft-auto-v",
+          "name": "Grand Theft Auto V",
+          "added": 22781
+        },
+        {
+          "id": 3328,
+          "slug": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "added": 22409
+        },
+        {
+          "id": 5679,
+          "slug": "the-elder-scrolls-v-skyrim",
+          "name": "The Elder Scrolls V: Skyrim",
+          "added": 16989
+        },
+        {
+          "id": 32,
+          "slug": "destiny-2",
+          "name": "Destiny 2",
+          "added": 14603
+        },
+        {
+          "id": 41494,
+          "slug": "cyberpunk-2077",
+          "name": "Cyberpunk 2077",
+          "added": 14092
+        },
+        {
+          "id": 766,
+          "slug": "warframe",
+          "name": "Warframe",
+          "added": 13180
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Nintendo Switch",
+      "slug": "nintendo-switch",
+      "games_count": 5809,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3328,
+          "slug": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "added": 22409
+        },
+        {
+          "id": 13536,
+          "slug": "portal",
+          "name": "Portal",
+          "added": 17904
+        },
+        {
+          "id": 5679,
+          "slug": "the-elder-scrolls-v-skyrim",
+          "name": "The Elder Scrolls V: Skyrim",
+          "added": 16989
+        },
+        {
+          "id": 4062,
+          "slug": "bioshock-infinite",
+          "name": "BioShock Infinite",
+          "added": 16175
+        },
+        {
+          "id": 1030,
+          "slug": "limbo",
+          "name": "Limbo",
+          "added": 14190
+        },
+        {
+          "id": 2454,
+          "slug": "doom",
+          "name": "DOOM (2016)",
+          "added": 14102
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "iOS",
+      "slug": "ios",
+      "games_count": 77460,
+      "image_background": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3439,
+          "slug": "life-is-strange-episode-1-2",
+          "name": "Life is Strange",
+          "added": 15965
+        },
+        {
+          "id": 1030,
+          "slug": "limbo",
+          "name": "Limbo",
+          "added": 14190
+        },
+        {
+          "id": 422,
+          "slug": "terraria",
+          "name": "Terraria",
+          "added": 13571
+        },
+        {
+          "id": 766,
+          "slug": "warframe",
+          "name": "Warframe",
+          "added": 13180
+        },
+        {
+          "id": 416,
+          "slug": "grand-theft-auto-san-andreas",
+          "name": "Grand Theft Auto: San Andreas",
+          "added": 12261
+        },
+        {
+          "id": 41,
+          "slug": "little-nightmares",
+          "name": "Little Nightmares",
+          "added": 11722
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Android",
+      "slug": "android",
+      "games_count": 52540,
+      "image_background": "https://media.rawg.io/media/games/6d3/6d33014a4ed48a19c30a77ead5a0f62e.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 13536,
+          "slug": "portal",
+          "name": "Portal",
+          "added": 17904
+        },
+        {
+          "id": 13537,
+          "slug": "half-life-2",
+          "name": "Half-Life 2",
+          "added": 16200
+        },
+        {
+          "id": 802,
+          "slug": "borderlands-2",
+          "name": "Borderlands 2",
+          "added": 16068
+        },
+        {
+          "id": 3439,
+          "slug": "life-is-strange-episode-1-2",
+          "name": "Life is Strange",
+          "added": 15965
+        },
+        {
+          "id": 1030,
+          "slug": "limbo",
+          "name": "Limbo",
+          "added": 14190
+        },
+        {
+          "id": 422,
+          "slug": "terraria",
+          "name": "Terraria",
+          "added": 13571
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Nintendo 3DS",
+      "slug": "nintendo-3ds",
+      "games_count": 1682,
+      "image_background": "https://media.rawg.io/media/games/041/041026016869e440fb1fb2b6be5222c4.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 422,
+          "slug": "terraria",
+          "name": "Terraria",
+          "added": 13571
+        },
+        {
+          "id": 22509,
+          "slug": "minecraft",
+          "name": "Minecraft",
+          "added": 9094
+        },
+        {
+          "id": 2597,
+          "slug": "lego-lord-of-the-rings",
+          "name": "LEGO The Lord of the Rings",
+          "added": 6012
+        },
+        {
+          "id": 250,
+          "slug": "the-binding-of-isaac-rebirth",
+          "name": "The Binding of Isaac: Rebirth",
+          "added": 5787
+        },
+        {
+          "id": 3729,
+          "slug": "lego-the-hobbit",
+          "name": "LEGO The Hobbit",
+          "added": 5500
+        },
+        {
+          "id": 4012,
+          "slug": "resident-evil-revelations-biohazard-revelations",
+          "name": "Resident Evil Revelations",
+          "added": 4521
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Nintendo DS",
+      "slug": "nintendo-ds",
+      "games_count": 2507,
+      "image_background": "https://media.rawg.io/media/games/eec/eeccbd9e91dd1696ddb1dffef99aec72.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 865,
+          "slug": "call-of-duty-black-ops",
+          "name": "Call of Duty: Black Ops",
+          "added": 7019
+        },
+        {
+          "id": 3486,
+          "slug": "syberia",
+          "name": "Syberia",
+          "added": 6855
+        },
+        {
+          "id": 2597,
+          "slug": "lego-lord-of-the-rings",
+          "name": "LEGO The Lord of the Rings",
+          "added": 6012
+        },
+        {
+          "id": 5578,
+          "slug": "grid",
+          "name": "GRID (2008)",
+          "added": 5426
+        },
+        {
+          "id": 4869,
+          "slug": "tomb-raider-underworld",
+          "name": "Tomb Raider: Underworld",
+          "added": 4981
+        },
+        {
+          "id": 5528,
+          "slug": "call-of-duty-world-at-war",
+          "name": "Call of Duty: World at War",
+          "added": 4663
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Nintendo DSi",
+      "slug": "nintendo-dsi",
+      "games_count": 37,
+      "image_background": "https://media.rawg.io/media/screenshots/078/078629e997421ca28e9098bd7a87cb10.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 19309,
+          "slug": "plants-vs-zombies-goty-edition",
+          "name": "Plants vs. Zombies GOTY Edition",
+          "added": 3979
+        },
+        {
+          "id": 949,
+          "slug": "cut-the-rope",
+          "name": "Cut the Rope",
+          "added": 685
+        },
+        {
+          "id": 223378,
+          "slug": "ace-attorney-investigations-miles-edgeworth",
+          "name": "Ace Attorney Investigations - Miles Edgeworth",
+          "added": 209
+        },
+        {
+          "id": 22727,
+          "slug": "jagged-alliance",
+          "name": "Jagged Alliance",
+          "added": 151
+        },
+        {
+          "id": 53802,
+          "slug": "dragons-lair",
+          "name": "Dragon's Lair",
+          "added": 82
+        },
+        {
+          "id": 25953,
+          "slug": "mario-vs-donkey-kong-minis-march-again",
+          "name": "Mario vs. Donkey Kong: Minis March Again!",
+          "added": 37
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "macOS",
+      "slug": "macos",
+      "games_count": 108375,
+      "image_background": "https://media.rawg.io/media/games/960/960b601d9541cec776c5fa42a00bf6c4.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3328,
+          "slug": "the-witcher-3-wild-hunt",
+          "name": "The Witcher 3: Wild Hunt",
+          "added": 22409
+        },
+        {
+          "id": 4200,
+          "slug": "portal-2",
+          "name": "Portal 2",
+          "added": 20999
+        },
+        {
+          "id": 13536,
+          "slug": "portal",
+          "name": "Portal",
+          "added": 17904
+        },
+        {
+          "id": 5286,
+          "slug": "tomb-raider",
+          "name": "Tomb Raider",
+          "added": 17886
+        },
+        {
+          "id": 12020,
+          "slug": "left-4-dead-2",
+          "name": "Left 4 Dead 2",
+          "added": 17553
+        },
+        {
+          "id": 13537,
+          "slug": "half-life-2",
+          "name": "Half-Life 2",
+          "added": 16200
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Linux",
+      "slug": "linux",
+      "games_count": 80710,
+      "image_background": "https://media.rawg.io/media/games/6fc/6fcf4cd3b17c288821388e6085bb0fc9.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 4200,
+          "slug": "portal-2",
+          "name": "Portal 2",
+          "added": 20999
+        },
+        {
+          "id": 4291,
+          "slug": "counter-strike-global-offensive",
+          "name": "Counter-Strike: Global Offensive",
+          "added": 18400
+        },
+        {
+          "id": 13536,
+          "slug": "portal",
+          "name": "Portal",
+          "added": 17904
+        },
+        {
+          "id": 12020,
+          "slug": "left-4-dead-2",
+          "name": "Left 4 Dead 2",
+          "added": 17553
+        },
+        {
+          "id": 13537,
+          "slug": "half-life-2",
+          "name": "Half-Life 2",
+          "added": 16200
+        },
+        {
+          "id": 4062,
+          "slug": "bioshock-infinite",
+          "name": "BioShock Infinite",
+          "added": 16175
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Xbox 360",
+      "slug": "xbox360",
+      "games_count": 2833,
+      "image_background": "https://media.rawg.io/media/games/5c0/5c0dd63002cb23f804aab327d40ef119.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3498,
+          "slug": "grand-theft-auto-v",
+          "name": "Grand Theft Auto V",
+          "added": 22781
+        },
+        {
+          "id": 4200,
+          "slug": "portal-2",
+          "name": "Portal 2",
+          "added": 20999
+        },
+        {
+          "id": 4291,
+          "slug": "counter-strike-global-offensive",
+          "name": "Counter-Strike: Global Offensive",
+          "added": 18400
+        },
+        {
+          "id": 5286,
+          "slug": "tomb-raider",
+          "name": "Tomb Raider",
+          "added": 17886
+        },
+        {
+          "id": 13536,
+          "slug": "portal",
+          "name": "Portal",
+          "added": 17904
+        },
+        {
+          "id": 12020,
+          "slug": "left-4-dead-2",
+          "name": "Left 4 Dead 2",
+          "added": 17553
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Xbox",
+      "slug": "xbox-old",
+      "games_count": 881,
+      "image_background": "https://media.rawg.io/media/games/662/6625a20ca1d13699ee7c191b20a02408.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 13537,
+          "slug": "half-life-2",
+          "name": "Half-Life 2",
+          "added": 16200
+        },
+        {
+          "id": 416,
+          "slug": "grand-theft-auto-san-andreas",
+          "name": "Grand Theft Auto: San Andreas",
+          "added": 12261
+        },
+        {
+          "id": 430,
+          "slug": "grand-theft-auto-vice-city",
+          "name": "Grand Theft Auto: Vice City",
+          "added": 9986
+        },
+        {
+          "id": 19301,
+          "slug": "counter-strike",
+          "name": "Counter-Strike",
+          "added": 9352
+        },
+        {
+          "id": 2361,
+          "slug": "psychonauts",
+          "name": "Psychonauts",
+          "added": 8343
+        },
+        {
+          "id": 432,
+          "slug": "grand-theft-auto-iii",
+          "name": "Grand Theft Auto III",
+          "added": 7358
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "PlayStation 3",
+      "slug": "playstation3",
+      "games_count": 3209,
+      "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3498,
+          "slug": "grand-theft-auto-v",
+          "name": "Grand Theft Auto V",
+          "added": 22781
+        },
+        {
+          "id": 4200,
+          "slug": "portal-2",
+          "name": "Portal 2",
+          "added": 20999
+        },
+        {
+          "id": 4291,
+          "slug": "counter-strike-global-offensive",
+          "name": "Counter-Strike: Global Offensive",
+          "added": 18400
+        },
+        {
+          "id": 13536,
+          "slug": "portal",
+          "name": "Portal",
+          "added": 17904
+        },
+        {
+          "id": 5286,
+          "slug": "tomb-raider",
+          "name": "Tomb Raider",
+          "added": 17886
+        },
+        {
+          "id": 5679,
+          "slug": "the-elder-scrolls-v-skyrim",
+          "name": "The Elder Scrolls V: Skyrim",
+          "added": 16989
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "PlayStation 2",
+      "slug": "playstation2",
+      "games_count": 3151,
+      "image_background": "https://media.rawg.io/media/games/6fd/6fd971ffa72faa1758960d25ef6196bc.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 416,
+          "slug": "grand-theft-auto-san-andreas",
+          "name": "Grand Theft Auto: San Andreas",
+          "added": 12261
+        },
+        {
+          "id": 18080,
+          "slug": "half-life",
+          "name": "Half-Life",
+          "added": 11577
+        },
+        {
+          "id": 430,
+          "slug": "grand-theft-auto-vice-city",
+          "name": "Grand Theft Auto: Vice City",
+          "added": 9986
+        },
+        {
+          "id": 2361,
+          "slug": "psychonauts",
+          "name": "Psychonauts",
+          "added": 8343
+        },
+        {
+          "id": 432,
+          "slug": "grand-theft-auto-iii",
+          "name": "Grand Theft Auto III",
+          "added": 7358
+        },
+        {
+          "id": 56184,
+          "slug": "resident-evil-4",
+          "name": "Resident Evil 4 (2005)",
+          "added": 7095
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "PlayStation",
+      "slug": "playstation1",
+      "games_count": 1699,
+      "image_background": "https://media.rawg.io/media/games/8fc/8fcc2ff5c7bcdb58199b1a4326817ceb.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 5159,
+          "slug": "resident-evil-2",
+          "name": "Resident Evil 2 (1998)",
+          "added": 6450
+        },
+        {
+          "id": 5193,
+          "slug": "oddworld-abes-oddysee",
+          "name": "Oddworld: Abe's Oddysee",
+          "added": 5764
+        },
+        {
+          "id": 3449,
+          "slug": "resident-evil",
+          "name": "Resident Evil",
+          "added": 5469
+        },
+        {
+          "id": 52939,
+          "slug": "final-fantasy-vii",
+          "name": "Final Fantasy VII (1997)",
+          "added": 4403
+        },
+        {
+          "id": 20569,
+          "slug": "ufo-enemy-unknown",
+          "name": "X-COM: UFO Defense",
+          "added": 3650
+        },
+        {
+          "id": 57908,
+          "slug": "tomb-raider-ii",
+          "name": "Tomb Raider II",
+          "added": 3292
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "PS Vita",
+      "slug": "ps-vita",
+      "games_count": 1462,
+      "image_background": "https://media.rawg.io/media/games/b4e/b4e4c73d5aa4ec66bbf75375c4847a2b.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 802,
+          "slug": "borderlands-2",
+          "name": "Borderlands 2",
+          "added": 16068
+        },
+        {
+          "id": 1030,
+          "slug": "limbo",
+          "name": "Limbo",
+          "added": 14190
+        },
+        {
+          "id": 422,
+          "slug": "terraria",
+          "name": "Terraria",
+          "added": 13571
+        },
+        {
+          "id": 23027,
+          "slug": "the-walking-dead",
+          "name": "The Walking Dead: Season 1",
+          "added": 11718
+        },
+        {
+          "id": 654,
+          "slug": "stardew-valley",
+          "name": "Stardew Valley",
+          "added": 11103
+        },
+        {
+          "id": 3612,
+          "slug": "hotline-miami",
+          "name": "Hotline Miami",
+          "added": 10956
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "PSP",
+      "slug": "psp",
+      "games_count": 1457,
+      "image_background": "https://media.rawg.io/media/games/9de/9de9d9c51e2867486222a7b3e0fb6062.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 13886,
+          "slug": "star-wars-battlefront-ii-2",
+          "name": "Star Wars: Battlefront II (2005)",
+          "added": 4901
+        },
+        {
+          "id": 5298,
+          "slug": "tomb-raider-legend",
+          "name": "Tomb Raider: Legend",
+          "added": 4548
+        },
+        {
+          "id": 5297,
+          "slug": "tomb-raider-anniversary",
+          "name": "Tomb Raider: Anniversary",
+          "added": 4449
+        },
+        {
+          "id": 58890,
+          "slug": "need-for-speed-most-wanted",
+          "name": "Need For Speed: Most Wanted",
+          "added": 3369
+        },
+        {
+          "id": 16543,
+          "slug": "lego-batman",
+          "name": "LEGO Batman",
+          "added": 3266
+        },
+        {
+          "id": 13926,
+          "slug": "prince-of-persia-the-two-thrones",
+          "name": "Prince of Persia: The Two Thrones",
+          "added": 2924
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Wii U",
+      "slug": "wii-u",
+      "games_count": 1114,
+      "image_background": "https://media.rawg.io/media/games/bee/bee483efadcf9d7e657e52184316a34e.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 422,
+          "slug": "terraria",
+          "name": "Terraria",
+          "added": 13571
+        },
+        {
+          "id": 3841,
+          "slug": "assassins-creed-iv-black-flag",
+          "name": "Assassin’s Creed IV: Black Flag",
+          "added": 9847
+        },
+        {
+          "id": 3144,
+          "slug": "super-meat-boy",
+          "name": "Super Meat Boy",
+          "added": 9722
+        },
+        {
+          "id": 22509,
+          "slug": "minecraft",
+          "name": "Minecraft",
+          "added": 9094
+        },
+        {
+          "id": 3687,
+          "slug": "watch-dogs",
+          "name": "Watch Dogs",
+          "added": 8475
+        },
+        {
+          "id": 3876,
+          "slug": "deus-ex-human-revolution-directors-cut",
+          "name": "Deus Ex: Human Revolution - Director's Cut",
+          "added": 7803
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Wii",
+      "slug": "wii",
+      "games_count": 2240,
+      "image_background": "https://media.rawg.io/media/screenshots/157/1571cdfb52888191eabaf53c2b897240.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 56184,
+          "slug": "resident-evil-4",
+          "name": "Resident Evil 4 (2005)",
+          "added": 7095
+        },
+        {
+          "id": 865,
+          "slug": "call-of-duty-black-ops",
+          "name": "Call of Duty: Black Ops",
+          "added": 7019
+        },
+        {
+          "id": 11276,
+          "slug": "call-of-duty-modern-warfare-3",
+          "name": "Call of Duty: Modern Warfare 3",
+          "added": 6411
+        },
+        {
+          "id": 2597,
+          "slug": "lego-lord-of-the-rings",
+          "name": "LEGO The Lord of the Rings",
+          "added": 6012
+        },
+        {
+          "id": 4869,
+          "slug": "tomb-raider-underworld",
+          "name": "Tomb Raider: Underworld",
+          "added": 4981
+        },
+        {
+          "id": 5528,
+          "slug": "call-of-duty-world-at-war",
+          "name": "Call of Duty: World at War",
+          "added": 4663
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "name": "GameCube",
+      "slug": "gamecube",
+      "games_count": 673,
+      "image_background": "https://media.rawg.io/media/games/33b/33b8837b3f396612d458414798524897.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 56184,
+          "slug": "resident-evil-4",
+          "name": "Resident Evil 4 (2005)",
+          "added": 7095
+        },
+        {
+          "id": 5159,
+          "slug": "resident-evil-2",
+          "name": "Resident Evil 2 (1998)",
+          "added": 6450
+        },
+        {
+          "id": 19592,
+          "slug": "hitman-2-silent-assassin",
+          "name": "Hitman 2: Silent Assassin",
+          "added": 4664
+        },
+        {
+          "id": 5298,
+          "slug": "tomb-raider-legend",
+          "name": "Tomb Raider: Legend",
+          "added": 4548
+        },
+        {
+          "id": 12018,
+          "slug": "star-wars-jedi-knight-ii-jedi-outcast",
+          "name": "Star Wars Jedi Knight II: Jedi Outcast",
+          "added": 3822
+        },
+        {
+          "id": 13909,
+          "slug": "prince-of-persia-the-sands-of-time",
+          "name": "Prince of Persia: The Sands of Time",
+          "added": 3524
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Nintendo 64",
+      "slug": "nintendo-64",
+      "games_count": 363,
+      "image_background": "https://media.rawg.io/media/screenshots/61f/61f183e3d12c7846ed6bd3c027a9fa47.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 5159,
+          "slug": "resident-evil-2",
+          "name": "Resident Evil 2 (1998)",
+          "added": 6450
+        },
+        {
+          "id": 54491,
+          "slug": "quake",
+          "name": "Quake",
+          "added": 3323
+        },
+        {
+          "id": 20466,
+          "slug": "worms-armageddon",
+          "name": "Worms Armageddon",
+          "added": 3183
+        },
+        {
+          "id": 54492,
+          "slug": "quake-2",
+          "name": "Quake II",
+          "added": 2823
+        },
+        {
+          "id": 25097,
+          "slug": "the-legend-of-zelda-ocarina-of-time",
+          "name": "The Legend of Zelda: Ocarina of Time (1998)",
+          "added": 1925
+        },
+        {
+          "id": 22900,
+          "slug": "daikatana",
+          "name": "John Romero's Daikatana",
+          "added": 1610
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Game Boy Advance",
+      "slug": "game-boy-advance",
+      "games_count": 967,
+      "image_background": "https://media.rawg.io/media/games/47b/47b50d880be8453bf9cda6e5c007bc26.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 53341,
+          "slug": "jet-set-radio-2012",
+          "name": "Jet Set Radio",
+          "added": 5321
+        },
+        {
+          "id": 17975,
+          "slug": "doom-ii",
+          "name": "DOOM II",
+          "added": 3382
+        },
+        {
+          "id": 53446,
+          "slug": "need-for-speed-underground-2-2",
+          "name": "Need for Speed: Underground 2",
+          "added": 2382
+        },
+        {
+          "id": 19646,
+          "slug": "splinter-cell",
+          "name": "Tom Clancy's Splinter Cell",
+          "added": 2299
+        },
+        {
+          "id": 4005,
+          "slug": "wolfenstein-3d",
+          "name": "Wolfenstein 3D",
+          "added": 1949
+        },
+        {
+          "id": 5265,
+          "slug": "need-for-speed-carbon",
+          "name": "Need For Speed Carbon",
+          "added": 1786
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Game Boy Color",
+      "slug": "game-boy-color",
+      "games_count": 431,
+      "image_background": "https://media.rawg.io/media/screenshots/fd2/fd22fcd8470c96a6cf30051c3d249a6b.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 20466,
+          "slug": "worms-armageddon",
+          "name": "Worms Armageddon",
+          "added": 3183
+        },
+        {
+          "id": 57607,
+          "slug": "metal-gear-solid-1",
+          "name": "Metal Gear Solid",
+          "added": 2353
+        },
+        {
+          "id": 52997,
+          "slug": "grand-theft-auto-2-1999",
+          "name": "Grand Theft Auto 2",
+          "added": 2035
+        },
+        {
+          "id": 52998,
+          "slug": "grand-theft-auto-1998",
+          "name": "Grand Theft Auto",
+          "added": 1963
+        },
+        {
+          "id": 25080,
+          "slug": "super-mario-bros",
+          "name": "Super Mario Bros.",
+          "added": 1562
+        },
+        {
+          "id": 24030,
+          "slug": "super-mario-bros-3",
+          "name": "Super Mario Bros. 3",
+          "added": 1236
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Game Boy",
+      "slug": "game-boy",
+      "games_count": 618,
+      "image_background": "https://media.rawg.io/media/games/e9a/e9a782a3f40f0e53ab64c7018251053e.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 5383,
+          "slug": "worms",
+          "name": "Worms",
+          "added": 2143
+        },
+        {
+          "id": 52998,
+          "slug": "grand-theft-auto-1998",
+          "name": "Grand Theft Auto",
+          "added": 1963
+        },
+        {
+          "id": 52175,
+          "slug": "battletoads",
+          "name": "Battletoads",
+          "added": 1898
+        },
+        {
+          "id": 54285,
+          "slug": "mortal-kombat",
+          "name": "Mortal Kombat",
+          "added": 1803
+        },
+        {
+          "id": 14829,
+          "slug": "turok",
+          "name": "Turok: Dinosaur Hunter",
+          "added": 1431
+        },
+        {
+          "id": 23762,
+          "slug": "pokemon-red",
+          "name": "Pokémon Red, Blue, Yellow",
+          "added": 1126
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "name": "SNES",
+      "slug": "snes",
+      "games_count": 991,
+      "image_background": "https://media.rawg.io/media/screenshots/c9c/c9ce3a67180418f8ef10d04a48d794e5.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 5383,
+          "slug": "worms",
+          "name": "Worms",
+          "added": 2143
+        },
+        {
+          "id": 4005,
+          "slug": "wolfenstein-3d",
+          "name": "Wolfenstein 3D",
+          "added": 1949
+        },
+        {
+          "id": 54285,
+          "slug": "mortal-kombat",
+          "name": "Mortal Kombat",
+          "added": 1803
+        },
+        {
+          "id": 52884,
+          "slug": "doom-2",
+          "name": "DOOM",
+          "added": 1738
+        },
+        {
+          "id": 1063,
+          "slug": "final-fantasy-vi",
+          "name": "FINAL FANTASY VI",
+          "added": 1590
+        },
+        {
+          "id": 24899,
+          "slug": "super-mario-world",
+          "name": "Super Mario World",
+          "added": 1589
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "NES",
+      "slug": "nes",
+      "games_count": 1025,
+      "image_background": "https://media.rawg.io/media/screenshots/656/6566c32aebb7b23af0573091132c2f2c.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 54122,
+          "slug": "ultima-4-quest-of-the-avatar",
+          "name": "Ultima IV: Quest of the Avatar",
+          "added": 2272
+        },
+        {
+          "id": 52175,
+          "slug": "battletoads",
+          "name": "Battletoads",
+          "added": 1898
+        },
+        {
+          "id": 25080,
+          "slug": "super-mario-bros",
+          "name": "Super Mario Bros.",
+          "added": 1562
+        },
+        {
+          "id": 24030,
+          "slug": "super-mario-bros-3",
+          "name": "Super Mario Bros. 3",
+          "added": 1236
+        },
+        {
+          "id": 24881,
+          "slug": "pac-man",
+          "name": "Pac-Man",
+          "added": 845
+        },
+        {
+          "id": 24072,
+          "slug": "the-legend-of-zelda",
+          "name": "The Legend of Zelda",
+          "added": 780
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Classic Macintosh",
+      "slug": "macintosh",
+      "games_count": 675,
+      "image_background": "https://media.rawg.io/media/games/0c5/0c5fcdf04048200da14b90e0e6cfaf6b.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 13554,
+          "slug": "fallout-a-post-nuclear-role-playing-game",
+          "name": "Fallout",
+          "added": 8526
+        },
+        {
+          "id": 2518,
+          "slug": "max-payne",
+          "name": "Max Payne",
+          "added": 5930
+        },
+        {
+          "id": 12018,
+          "slug": "star-wars-jedi-knight-ii-jedi-outcast",
+          "name": "Star Wars Jedi Knight II: Jedi Outcast",
+          "added": 3822
+        },
+        {
+          "id": 17975,
+          "slug": "doom-ii",
+          "name": "DOOM II",
+          "added": 3382
+        },
+        {
+          "id": 54491,
+          "slug": "quake",
+          "name": "Quake",
+          "added": 3323
+        },
+        {
+          "id": 57908,
+          "slug": "tomb-raider-ii",
+          "name": "Tomb Raider II",
+          "added": 3292
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Apple II",
+      "slug": "apple-ii",
+      "games_count": 424,
+      "image_background": "https://media.rawg.io/media/games/941/94139518bc51a86b9e1b762e0b8b62c8.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 30119,
+          "slug": "wasteland",
+          "name": "Wasteland",
+          "added": 2281
+        },
+        {
+          "id": 54122,
+          "slug": "ultima-4-quest-of-the-avatar",
+          "name": "Ultima IV: Quest of the Avatar",
+          "added": 2272
+        },
+        {
+          "id": 22991,
+          "slug": "akalabeth-world-of-doom-2",
+          "name": "Akalabeth: World of Doom",
+          "added": 1524
+        },
+        {
+          "id": 24881,
+          "slug": "pac-man",
+          "name": "Pac-Man",
+          "added": 845
+        },
+        {
+          "id": 29908,
+          "slug": "another-world",
+          "name": "Another World",
+          "added": 832
+        },
+        {
+          "id": 51175,
+          "slug": "leisure-suit-larry-1-in-the-land-of-the-lounge-l-2",
+          "name": "Leisure Suit Larry 1 - In the Land of the Lounge Lizards",
+          "added": 763
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "name": "Commodore / Amiga",
+      "slug": "commodore-amiga",
+      "games_count": 2084,
+      "image_background": "https://media.rawg.io/media/screenshots/101/1015fe740ce5654eb97c9140f6da3c3e.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 20569,
+          "slug": "ufo-enemy-unknown",
+          "name": "X-COM: UFO Defense",
+          "added": 3650
+        },
+        {
+          "id": 54491,
+          "slug": "quake",
+          "name": "Quake",
+          "added": 3323
+        },
+        {
+          "id": 54492,
+          "slug": "quake-2",
+          "name": "Quake II",
+          "added": 2823
+        },
+        {
+          "id": 22734,
+          "slug": "beneath-a-steel-sky",
+          "name": "Beneath a Steel Sky",
+          "added": 2706
+        },
+        {
+          "id": 30119,
+          "slug": "wasteland",
+          "name": "Wasteland",
+          "added": 2281
+        },
+        {
+          "id": 54122,
+          "slug": "ultima-4-quest-of-the-avatar",
+          "name": "Ultima IV: Quest of the Avatar",
+          "added": 2272
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Atari 7800",
+      "slug": "atari-7800",
+      "games_count": 64,
+      "image_background": "https://media.rawg.io/media/screenshots/565/56504b28b184dbc630a7de118e39d822.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 3802,
+          "slug": "double-dragon",
+          "name": "Double Dragon",
+          "added": 490
+        },
+        {
+          "id": 52512,
+          "slug": "arcade-archives-donkey-kong",
+          "name": "Donkey Kong",
+          "added": 453
+        },
+        {
+          "id": 52434,
+          "slug": "mario-bros-1983",
+          "name": "Mario Bros. (1983)",
+          "added": 331
+        },
+        {
+          "id": 28279,
+          "slug": "joust",
+          "name": "Joust",
+          "added": 187
+        },
+        {
+          "id": 52513,
+          "slug": "donkey-kong-jr",
+          "name": "Donkey Kong Jr.",
+          "added": 155
+        },
+        {
+          "id": 53830,
+          "slug": "galaga-1981",
+          "name": "Galaga (1981)",
+          "added": 153
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Atari 5200",
+      "slug": "atari-5200",
+      "games_count": 64,
+      "image_background": "https://media.rawg.io/media/screenshots/678/6786598cba3939d48ed60cbd1a3723f4.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 24881,
+          "slug": "pac-man",
+          "name": "Pac-Man",
+          "added": 845
+        },
+        {
+          "id": 52434,
+          "slug": "mario-bros-1983",
+          "name": "Mario Bros. (1983)",
+          "added": 331
+        },
+        {
+          "id": 28279,
+          "slug": "joust",
+          "name": "Joust",
+          "added": 187
+        },
+        {
+          "id": 52423,
+          "slug": "galaxian",
+          "name": "Galaxian",
+          "added": 186
+        },
+        {
+          "id": 52444,
+          "slug": "space-invaders-1978",
+          "name": "Space Invaders (1978)",
+          "added": 170
+        },
+        {
+          "id": 52418,
+          "slug": "dig-dug-1982",
+          "name": "Dig Dug (1982)",
+          "added": 137
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Atari 2600",
+      "slug": "atari-2600",
+      "games_count": 294,
+      "image_background": "https://media.rawg.io/media/screenshots/ff6/ff623993a854663931c1e78d72a16a5a.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 24881,
+          "slug": "pac-man",
+          "name": "Pac-Man",
+          "added": 845
+        },
+        {
+          "id": 52623,
+          "slug": "tetris-1984",
+          "name": "Tetris (1984)",
+          "added": 670
+        },
+        {
+          "id": 3802,
+          "slug": "double-dragon",
+          "name": "Double Dragon",
+          "added": 490
+        },
+        {
+          "id": 52512,
+          "slug": "arcade-archives-donkey-kong",
+          "name": "Donkey Kong",
+          "added": 453
+        },
+        {
+          "id": 52434,
+          "slug": "mario-bros-1983",
+          "name": "Mario Bros. (1983)",
+          "added": 331
+        },
+        {
+          "id": 52467,
+          "slug": "track-field",
+          "name": "Track & Field",
+          "added": 218
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Atari Flashback",
+      "slug": "atari-flashback",
+      "games_count": 30,
+      "image_background": "https://media.rawg.io/media/screenshots/2aa/2aa07f58491e14b0183333f8956bc802.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 53138,
+          "slug": "pong-1972",
+          "name": "Pong (1972)",
+          "added": 127
+        },
+        {
+          "id": 52391,
+          "slug": "adventure-game-atari",
+          "name": "Adventure",
+          "added": 69
+        },
+        {
+          "id": 52563,
+          "slug": "pitfall-1982",
+          "name": "Pitfall! (1982)",
+          "added": 64
+        },
+        {
+          "id": 52402,
+          "slug": "breakout-1976",
+          "name": "Breakout (1976)",
+          "added": 62
+        },
+        {
+          "id": 52436,
+          "slug": "missile-command-1980",
+          "name": "Missile Command (1980)",
+          "added": 53
+        },
+        {
+          "id": 52409,
+          "slug": "combat-1977",
+          "name": "Combat (1977)",
+          "added": 45
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Atari 8-bit",
+      "slug": "atari-8-bit",
+      "games_count": 309,
+      "image_background": "https://media.rawg.io/media/games/876/8764efc52fba503a00af64a2cd51f66c.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 54122,
+          "slug": "ultima-4-quest-of-the-avatar",
+          "name": "Ultima IV: Quest of the Avatar",
+          "added": 2272
+        },
+        {
+          "id": 24881,
+          "slug": "pac-man",
+          "name": "Pac-Man",
+          "added": 845
+        },
+        {
+          "id": 52512,
+          "slug": "arcade-archives-donkey-kong",
+          "name": "Donkey Kong",
+          "added": 453
+        },
+        {
+          "id": 52434,
+          "slug": "mario-bros-1983",
+          "name": "Mario Bros. (1983)",
+          "added": 331
+        },
+        {
+          "id": 28279,
+          "slug": "joust",
+          "name": "Joust",
+          "added": 187
+        },
+        {
+          "id": 25161,
+          "slug": "lode-runner",
+          "name": "Lode Runner",
+          "added": 186
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Atari ST",
+      "slug": "atari-st",
+      "games_count": 836,
+      "image_background": "https://media.rawg.io/media/games/e6a/e6a509fed4879271d7d7eaba04349d10.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 54122,
+          "slug": "ultima-4-quest-of-the-avatar",
+          "name": "Ultima IV: Quest of the Avatar",
+          "added": 2272
+        },
+        {
+          "id": 22733,
+          "slug": "lure-of-the-temptress",
+          "name": "Lure of the Temptress",
+          "added": 1787
+        },
+        {
+          "id": 29908,
+          "slug": "another-world",
+          "name": "Another World",
+          "added": 832
+        },
+        {
+          "id": 16122,
+          "slug": "loom",
+          "name": "LOOM",
+          "added": 801
+        },
+        {
+          "id": 31542,
+          "slug": "indiana-jones-and-the-last-crusade",
+          "name": "Indiana Jones and the Last Crusade: The Graphic Adventure",
+          "added": 779
+        },
+        {
+          "id": 51175,
+          "slug": "leisure-suit-larry-1-in-the-land-of-the-lounge-l-2",
+          "name": "Leisure Suit Larry 1 - In the Land of the Lounge Lizards",
+          "added": 763
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Atari Lynx",
+      "slug": "atari-lynx",
+      "games_count": 57,
+      "image_background": "https://media.rawg.io/media/screenshots/d71/d71b68d3f6b1810bc9d64d7aea746d30.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 29391,
+          "slug": "eye-of-the-beholder",
+          "name": "Eye of the Beholder",
+          "added": 1207
+        },
+        {
+          "id": 3802,
+          "slug": "double-dragon",
+          "name": "Double Dragon",
+          "added": 490
+        },
+        {
+          "id": 30501,
+          "slug": "chips-challenge",
+          "name": "Chip's Challenge",
+          "added": 466
+        },
+        {
+          "id": 53467,
+          "slug": "paperboy",
+          "name": "Paperboy",
+          "added": 209
+        },
+        {
+          "id": 52438,
+          "slug": "ms-pac-man",
+          "name": "Ms. Pac-Man",
+          "added": 120
+        },
+        {
+          "id": 53975,
+          "slug": "ninja-gaiden-iii-the-ancient-ship-of-doom",
+          "name": "Ninja Gaiden III: The Ancient Ship of Doom (1991)",
+          "added": 115
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Atari XEGS",
+      "slug": "atari-xegs",
+      "games_count": 22,
+      "image_background": "https://media.rawg.io/media/screenshots/769/7691726d70c23c029903df08858df001.jpg",
+      "image": null,
+      "year_start": null,
+      "year_end": null,
+      "games": [
+        {
+          "id": 52512,
+          "slug": "arcade-archives-donkey-kong",
+          "name": "Donkey Kong",
+          "added": 453
+        },
+        {
+          "id": 52434,
+          "slug": "mario-bros-1983",
+          "name": "Mario Bros. (1983)",
+          "added": 331
+        },
+        {
+          "id": 34571,
+          "slug": "lode-runner-1983",
+          "name": "Lode Runner (1983)",
+          "added": 141
+        },
+        {
+          "id": 53687,
+          "slug": "archon-the-light-and-the-dark",
+          "name": "Archon: The Light and the Dark",
+          "added": 21
+        },
+        {
+          "id": 52605,
+          "slug": "summer-games",
+          "name": "Summer Games",
+          "added": 25
+        },
+        {
+          "id": 52413,
+          "slug": "crossbow",
+          "name": "Crossbow",
+          "added": 15
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2051 @@
+{
+  "count": 104,
+  "next": "https://api.rawg.io/api/games?dates=2026-10-29%2C2026-11-28&ordering=-released&page=2&page_size=5",
+  "previous": null,
+  "results": [
+    {
+      "slug": "cucumber-2",
+      "name": "Cucumber",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "stores": [
+        {
+          "store": {
+            "id": 1,
+            "name": "Steam",
+            "slug": "steam"
+          }
+        }
+      ],
+      "released": "2026-11-25",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/screenshots/9d3/9d3a061ee3492bb6f58c636ca89d6fda.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 0,
+      "added_by_status": null,
+      "metacritic": null,
+      "suggestions_count": 0,
+      "updated": "2026-11-28T03:51:38",
+      "id": 1021015,
+      "score": null,
+      "clip": null,
+      "tags": [
+        {
+          "id": 31,
+          "name": "Singleplayer",
+          "slug": "singleplayer",
+          "language": "eng",
+          "games_count": 252556,
+          "image_background": "https://media.rawg.io/media/games/34b/34b1f1850a1c06fd971bc6ab3ac0ce0e.jpg"
+        },
+        {
+          "id": 42396,
+          "name": "Для одного игрока",
+          "slug": "dlia-odnogo-igroka",
+          "language": "rus",
+          "games_count": 72071,
+          "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+        },
+        {
+          "id": 40847,
+          "name": "Steam Achievements",
+          "slug": "steam-achievements",
+          "language": "eng",
+          "games_count": 52673,
+          "image_background": "https://media.rawg.io/media/games/198/1988a337305e008b41d7f536ce9b73f6.jpg"
+        },
+        {
+          "id": 42399,
+          "name": "Казуальная игра",
+          "slug": "kazualnaia-igra",
+          "language": "rus",
+          "games_count": 55858,
+          "image_background": "https://media.rawg.io/media/games/18c/18ca24ed4b700668c36b11ebc35f3d23.jpg"
+        },
+        {
+          "id": 45,
+          "name": "2D",
+          "slug": "2d",
+          "language": "eng",
+          "games_count": 208615,
+          "image_background": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg"
+        },
+        {
+          "id": 16,
+          "name": "Horror",
+          "slug": "horror",
+          "language": "eng",
+          "games_count": 49468,
+          "image_background": "https://media.rawg.io/media/games/157/15742f2f67eacff546738e1ab5c19d20.jpg"
+        },
+        {
+          "id": 42413,
+          "name": "Симулятор",
+          "slug": "simuliator",
+          "language": "rus",
+          "games_count": 26642,
+          "image_background": "https://media.rawg.io/media/games/27b/27b02ffaab6b250cc31bf43baca1fc34.jpg"
+        },
+        {
+          "id": 42481,
+          "name": "Юмор",
+          "slug": "iumor",
+          "language": "rus",
+          "games_count": 8345,
+          "image_background": "https://media.rawg.io/media/games/e3d/e3ddc524c6292a435d01d97cc5f42ea7.jpg"
+        },
+        {
+          "id": 123,
+          "name": "Comedy",
+          "slug": "comedy",
+          "language": "eng",
+          "games_count": 15014,
+          "image_background": "https://media.rawg.io/media/games/af7/af7a831001c5c32c46e950cc883b8cb7.jpg"
+        },
+        {
+          "id": 79,
+          "name": "Free to Play",
+          "slug": "free-to-play",
+          "language": "eng",
+          "games_count": 10085,
+          "image_background": "https://media.rawg.io/media/games/baf/baf9905270314e07e6850cffdb51df41.jpg"
+        },
+        {
+          "id": 42538,
+          "name": "Бесплатная игра",
+          "slug": "besplatnaia-igra",
+          "language": "rus",
+          "games_count": 10071,
+          "image_background": "https://media.rawg.io/media/games/ec3/ec3a7db7b8ab5a71aad622fe7c62632f.jpg"
+        },
+        {
+          "id": 42587,
+          "name": "Аркада",
+          "slug": "arkada",
+          "language": "rus",
+          "games_count": 15273,
+          "image_background": "https://media.rawg.io/media/games/31b/31b1a1a45ad7103e52eed8ef658209a2.jpg"
+        },
+        {
+          "id": 40837,
+          "name": "In-App Purchases",
+          "slug": "in-app-purchases",
+          "language": "eng",
+          "games_count": 3472,
+          "image_background": "https://media.rawg.io/media/games/18c/18ca24ed4b700668c36b11ebc35f3d23.jpg"
+        },
+        {
+          "id": 42564,
+          "name": "Расслабляющая",
+          "slug": "rasslabliaiushchaia",
+          "language": "rus",
+          "games_count": 14162,
+          "image_background": "https://media.rawg.io/media/screenshots/066/066eb1b7a3f332b8089645fbf8c3ebdc.jpg"
+        },
+        {
+          "id": 138,
+          "name": "Relaxing",
+          "slug": "relaxing",
+          "language": "eng",
+          "games_count": 21867,
+          "image_background": "https://media.rawg.io/media/screenshots/3b1/3b1855db98916d9d473922795f52a25a.jpeg"
+        },
+        {
+          "id": 91686,
+          "name": "Family Sharing",
+          "slug": "family-sharing",
+          "language": "eng",
+          "games_count": 30705,
+          "image_background": "https://media.rawg.io/media/games/003/0033ae7d21418ff5a7807ab2c7d90247.jpg"
+        },
+        {
+          "id": 42655,
+          "name": "Психологическая",
+          "slug": "psikhologicheskaia",
+          "language": "rus",
+          "games_count": 2783,
+          "image_background": "https://media.rawg.io/media/games/8f5/8f5c25901d96e709ea631599106eda1c.jpg"
+        },
+        {
+          "id": 285,
+          "name": "Psychological",
+          "slug": "psychological",
+          "language": "eng",
+          "games_count": 2885,
+          "image_background": "https://media.rawg.io/media/games/09b/09b41c1a2c5761c5b1772a4ae238bb0e.jpg"
+        },
+        {
+          "id": 49959,
+          "name": "2D Platformer",
+          "slug": "2d-platformer-3",
+          "language": "eng",
+          "games_count": 9568,
+          "image_background": "https://media.rawg.io/media/screenshots/120/120d930368bc171c42f9caab94e33c65.jpg"
+        },
+        {
+          "id": 49995,
+          "name": "2D-платформер",
+          "slug": "2d-platformer-4",
+          "language": "eng",
+          "games_count": 9522,
+          "image_background": "https://media.rawg.io/media/screenshots/60b/60b74fccd30274db00ef51b97b41862c.jpg"
+        },
+        {
+          "id": 272,
+          "name": "Inventory Management",
+          "slug": "inventory-management",
+          "language": "eng",
+          "games_count": 1845,
+          "image_background": "https://media.rawg.io/media/games/65f/65f661f1487395055ba05e0a95fc0330.jpg"
+        },
+        {
+          "id": 42697,
+          "name": "Искусственный интеллект",
+          "slug": "iskusstvennyi-intellekt",
+          "language": "rus",
+          "games_count": 1997,
+          "image_background": "https://media.rawg.io/media/screenshots/e70/e7013ac8595498ac5b15f3ce4919d9b7.jpg"
+        },
+        {
+          "id": 786,
+          "name": "hentai",
+          "slug": "hentai",
+          "language": "eng",
+          "games_count": 4024,
+          "image_background": "https://media.rawg.io/media/screenshots/552/552e32852cef9ba44ae16912e2da758d.jpg"
+        },
+        {
+          "id": 202,
+          "name": "Artificial Intelligence",
+          "slug": "artificial-intelligence",
+          "language": "eng",
+          "games_count": 1973,
+          "image_background": "https://media.rawg.io/media/games/d32/d32160f66590e4507e63d7ea672c5084.jpg"
+        },
+        {
+          "id": 49969,
+          "name": "Farming Sim",
+          "slug": "farming-sim-2",
+          "language": "eng",
+          "games_count": 1138,
+          "image_background": "https://media.rawg.io/media/games/30a/30a0519b83acc48ac2068705d0cc7b38.jpg"
+        },
+        {
+          "id": 13316,
+          "name": "idler",
+          "slug": "idler",
+          "language": "eng",
+          "games_count": 2926,
+          "image_background": "https://media.rawg.io/media/screenshots/8fd/8fd5d68a63286e8f476c10846a42e631.jpg"
+        },
+        {
+          "id": 58272,
+          "name": "Симулятор фермы",
+          "slug": "simuliator-fermy",
+          "language": "rus",
+          "games_count": 1097,
+          "image_background": "https://media.rawg.io/media/games/196/196381a3afc69bd73d4374fdbf5ef774.jpg"
+        },
+        {
+          "id": 58128,
+          "name": "Хентай",
+          "slug": "khentai",
+          "language": "eng",
+          "games_count": 3613,
+          "image_background": "https://media.rawg.io/media/screenshots/135/135eaca8063e657aaa29b78a47cb3765.jpg"
+        },
+        {
+          "id": 59332,
+          "name": "Idle-игра",
+          "slug": "idle-igra",
+          "language": "eng",
+          "games_count": 2829,
+          "image_background": "https://media.rawg.io/media/screenshots/10f/10fc01b16b8858e04ec37656edf29630.jpg"
+        },
+        {
+          "id": 70353,
+          "name": "Менеджмент инвентаря",
+          "slug": "menedzhment-inventaria",
+          "language": "rus",
+          "games_count": 1573,
+          "image_background": "https://media.rawg.io/media/screenshots/884/8845dbf1e82f5b1a6ef3a2a243def650.jpg"
+        },
+        {
+          "id": 55320,
+          "name": "Creature Collector",
+          "slug": "creature-collector",
+          "language": "eng",
+          "games_count": 1624,
+          "image_background": "https://media.rawg.io/media/screenshots/674/6740ddd051de766ebd3e34d1cb5e1a65.jpg"
+        },
+        {
+          "id": 91736,
+          "name": "Коллекционирование существ",
+          "slug": "kollektsionirovanie-sushchestv",
+          "language": "rus",
+          "games_count": 936,
+          "image_background": "https://media.rawg.io/media/screenshots/7e9/7e9271f147bb8a60ab433af961c07b8d.jpg"
+        },
+        {
+          "id": 1648,
+          "name": "incremental",
+          "slug": "incremental",
+          "language": "eng",
+          "games_count": 986,
+          "image_background": "https://media.rawg.io/media/screenshots/104/1048b374d3428db528dae65294523fe9.jpg"
+        },
+        {
+          "id": 92450,
+          "name": "Инкрементальная",
+          "slug": "inkrementalnaia",
+          "language": "rus",
+          "games_count": 151,
+          "image_background": "https://media.rawg.io/media/screenshots/92c/92c697e338661f15bf54ec04ffc635f6.jpg"
+        }
+      ],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/screenshots/9d3/9d3a061ee3492bb6f58c636ca89d6fda.jpg"
+        },
+        {
+          "id": 4326651,
+          "image": "https://media.rawg.io/media/screenshots/658/658f8f3d9aa60babf5b4ef0d8d4bc2b7.jpg"
+        },
+        {
+          "id": 4326652,
+          "image": "https://media.rawg.io/media/screenshots/f21/f2193cbfbe57952aae66452e809d6334.jpg"
+        },
+        {
+          "id": 4326653,
+          "image": "https://media.rawg.io/media/screenshots/408/408dc33c8a518e3c9e895f62e56355e2.jpg"
+        },
+        {
+          "id": 4326654,
+          "image": "https://media.rawg.io/media/screenshots/779/7797940d23e2663d9af73c5465664e3a.jpg"
+        },
+        {
+          "id": 4326655,
+          "image": "https://media.rawg.io/media/screenshots/9d3/9d3a061ee3492bb6f58c636ca89d6fda.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": 40,
+          "name": "Casual",
+          "slug": "casual"
+        },
+        {
+          "id": 14,
+          "name": "Simulation",
+          "slug": "simulation"
+        }
+      ]
+    },
+    {
+      "slug": "the-inconvenience-store-2",
+      "name": "The Inconvenience Store",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "stores": [
+        {
+          "store": {
+            "id": 1,
+            "name": "Steam",
+            "slug": "steam"
+          }
+        }
+      ],
+      "released": "2026-11-25",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/screenshots/5a8/5a824cab8db6be27086107ebf05966f1.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 0,
+      "added_by_status": null,
+      "metacritic": null,
+      "suggestions_count": 0,
+      "updated": "2026-11-28T03:47:26",
+      "id": 1021011,
+      "score": null,
+      "clip": null,
+      "tags": [
+        {
+          "id": 31,
+          "name": "Singleplayer",
+          "slug": "singleplayer",
+          "language": "eng",
+          "games_count": 252556,
+          "image_background": "https://media.rawg.io/media/games/34b/34b1f1850a1c06fd971bc6ab3ac0ce0e.jpg"
+        },
+        {
+          "id": 42396,
+          "name": "Для одного игрока",
+          "slug": "dlia-odnogo-igroka",
+          "language": "rus",
+          "games_count": 72071,
+          "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+        },
+        {
+          "id": 42417,
+          "name": "Экшен",
+          "slug": "ekshen",
+          "language": "rus",
+          "games_count": 51180,
+          "image_background": "https://media.rawg.io/media/games/73e/73eecb8909e0c39fb246f457b5d6cbbe.jpg"
+        },
+        {
+          "id": 42392,
+          "name": "Приключение",
+          "slug": "prikliuchenie",
+          "language": "rus",
+          "games_count": 49772,
+          "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+        },
+        {
+          "id": 40849,
+          "name": "Steam Cloud",
+          "slug": "steam-cloud",
+          "language": "eng",
+          "games_count": 26329,
+          "image_background": "https://media.rawg.io/media/games/310/3106b0e012271c5ffb16497b070be739.jpg"
+        },
+        {
+          "id": 13,
+          "name": "Atmospheric",
+          "slug": "atmospheric",
+          "language": "eng",
+          "games_count": 40140,
+          "image_background": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
+        },
+        {
+          "id": 42442,
+          "name": "Открытый мир",
+          "slug": "otkrytyi-mir",
+          "language": "rus",
+          "games_count": 7555,
+          "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+        },
+        {
+          "id": 36,
+          "name": "Open World",
+          "slug": "open-world",
+          "language": "eng",
+          "games_count": 9370,
+          "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+        },
+        {
+          "id": 42429,
+          "name": "От первого лица",
+          "slug": "ot-pervogo-litsa",
+          "language": "rus",
+          "games_count": 16808,
+          "image_background": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg"
+        },
+        {
+          "id": 8,
+          "name": "First-Person",
+          "slug": "first-person",
+          "language": "eng",
+          "games_count": 37734,
+          "image_background": "https://media.rawg.io/media/games/b8c/b8c243eaa0fbac8115e0cdccac3f91dc.jpg"
+        },
+        {
+          "id": 16,
+          "name": "Horror",
+          "slug": "horror",
+          "language": "eng",
+          "games_count": 49468,
+          "image_background": "https://media.rawg.io/media/games/157/15742f2f67eacff546738e1ab5c19d20.jpg"
+        },
+        {
+          "id": 6,
+          "name": "Exploration",
+          "slug": "exploration",
+          "language": "eng",
+          "games_count": 29603,
+          "image_background": "https://media.rawg.io/media/games/849/849414b978db37d4563ff9e4b0d3a787.jpg"
+        },
+        {
+          "id": 42452,
+          "name": "Выживание",
+          "slug": "vyzhivanie",
+          "language": "rus",
+          "games_count": 8420,
+          "image_background": "https://media.rawg.io/media/games/b54/b54598d1d5cc31899f4f0a7e3122a7b0.jpg"
+        },
+        {
+          "id": 1,
+          "name": "Survival",
+          "slug": "survival",
+          "language": "eng",
+          "games_count": 10997,
+          "image_background": "https://media.rawg.io/media/games/48e/48e63bbddeddbe9ba81942772b156664.jpg"
+        },
+        {
+          "id": 15,
+          "name": "Stealth",
+          "slug": "stealth",
+          "language": "eng",
+          "games_count": 7222,
+          "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+        },
+        {
+          "id": 42439,
+          "name": "Стелс",
+          "slug": "stels",
+          "language": "rus",
+          "games_count": 3070,
+          "image_background": "https://media.rawg.io/media/games/fd8/fd882c8267a44621a0de6f9cec77ae90.jpg"
+        },
+        {
+          "id": 69,
+          "name": "Action-Adventure",
+          "slug": "action-adventure",
+          "language": "eng",
+          "games_count": 21228,
+          "image_background": "https://media.rawg.io/media/games/8d4/8d46786ca86b1d95f3dc7e700e2dc4dd.jpg"
+        },
+        {
+          "id": 42490,
+          "name": "Приключенческий экшен",
+          "slug": "prikliuchencheskii-ekshen",
+          "language": "rus",
+          "games_count": 13613,
+          "image_background": "https://media.rawg.io/media/games/942/9424d6bb763dc38d9378b488603c87fa.jpg"
+        },
+        {
+          "id": 42471,
+          "name": "Хоррор на выживание",
+          "slug": "khorror-na-vyzhivanie",
+          "language": "rus",
+          "games_count": 4685,
+          "image_background": "https://media.rawg.io/media/games/447/4470c1e76f01acfaf5af9c207d1c1c92.jpg"
+        },
+        {
+          "id": 17,
+          "name": "Survival Horror",
+          "slug": "survival-horror",
+          "language": "eng",
+          "games_count": 10049,
+          "image_background": "https://media.rawg.io/media/games/e11/e11325e2f89151d31f612e38dee3b6a0.jpg"
+        },
+        {
+          "id": 125,
+          "name": "Crafting",
+          "slug": "crafting",
+          "language": "eng",
+          "games_count": 5612,
+          "image_background": "https://media.rawg.io/media/screenshots/d68/d684c5ec81b8ea46bfd4b5c3bae4007f.jpg"
+        },
+        {
+          "id": 1465,
+          "name": "combat",
+          "slug": "combat",
+          "language": "eng",
+          "games_count": 16721,
+          "image_background": "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg"
+        },
+        {
+          "id": 42497,
+          "name": "Крафтинг",
+          "slug": "krafting",
+          "language": "rus",
+          "games_count": 4310,
+          "image_background": "https://media.rawg.io/media/games/739/73990e3ec9f43a9e8ecafe207fa4f368.jpg"
+        },
+        {
+          "id": 58132,
+          "name": "Атмосферная",
+          "slug": "atmosfernaia",
+          "language": "rus",
+          "games_count": 15844,
+          "image_background": "https://media.rawg.io/media/games/082/082365507ff04d456c700157072d35db.jpg"
+        },
+        {
+          "id": 42550,
+          "name": "Строительство базы",
+          "slug": "stroitelstvo-bazy",
+          "language": "rus",
+          "games_count": 3171,
+          "image_background": "https://media.rawg.io/media/games/6b2/6b253d2d39fc05b2368e5e78bb4abffc.jpg"
+        },
+        {
+          "id": 42418,
+          "name": "Процедурная генерация",
+          "slug": "protsedurnaia-generatsiia",
+          "language": "rus",
+          "games_count": 4498,
+          "image_background": "https://media.rawg.io/media/screenshots/f7b/f7be8b51b1f9d94ddeac27f7b7229440.jpg"
+        },
+        {
+          "id": 66533,
+          "name": "Исследования",
+          "slug": "issledovaniia",
+          "language": "rus",
+          "games_count": 14881,
+          "image_background": "https://media.rawg.io/media/games/cd0/cd074f3f6045297cda9ad077273c09b6.jpg"
+        },
+        {
+          "id": 180,
+          "name": "Base Building",
+          "slug": "base-building",
+          "language": "eng",
+          "games_count": 3037,
+          "image_background": "https://media.rawg.io/media/games/000/0002b2686a50b30762fb6040a8d9187f.jpg"
+        },
+        {
+          "id": 171,
+          "name": "PvE",
+          "slug": "pve",
+          "language": "eng",
+          "games_count": 8216,
+          "image_background": "https://media.rawg.io/media/screenshots/c41/c41d38ea6b8428adb64824df2a1a0a26.jpg"
+        },
+        {
+          "id": 58127,
+          "name": "Бой",
+          "slug": "boi-2",
+          "language": "rus",
+          "games_count": 11466,
+          "image_background": "https://media.rawg.io/media/games/de6/de66bc4c72b45c3bb906c85d0628112d.jpg"
+        },
+        {
+          "id": 98,
+          "name": "Loot",
+          "slug": "loot",
+          "language": "eng",
+          "games_count": 2947,
+          "image_background": "https://media.rawg.io/media/games/33d/33df5a032898b8ab7e3773c7a5f1d336.jpg"
+        },
+        {
+          "id": 196,
+          "name": "Procedural Generation",
+          "slug": "procedural-generation",
+          "language": "eng",
+          "games_count": 9066,
+          "image_background": "https://media.rawg.io/media/games/1d6/1d6f294a27ff1b90d4a4a79d42d3f7b2.jpg"
+        },
+        {
+          "id": 42631,
+          "name": "Управление ресурсами",
+          "slug": "upravlenie-resursami",
+          "language": "rus",
+          "games_count": 4287,
+          "image_background": "https://media.rawg.io/media/games/ea6/ea6d85ea0239943ff31a86097fb3fbc3.jpg"
+        },
+        {
+          "id": 42575,
+          "name": "Лут",
+          "slug": "lut",
+          "language": "rus",
+          "games_count": 1768,
+          "image_background": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg"
+        },
+        {
+          "id": 147,
+          "name": "Resource Management",
+          "slug": "resource-management",
+          "language": "eng",
+          "games_count": 4130,
+          "image_background": "https://media.rawg.io/media/games/7e4/7e4e22b76da131e9690d5757555093c2.jpg"
+        },
+        {
+          "id": 91686,
+          "name": "Family Sharing",
+          "slug": "family-sharing",
+          "language": "eng",
+          "games_count": 30705,
+          "image_background": "https://media.rawg.io/media/games/003/0033ae7d21418ff5a7807ab2c7d90247.jpg"
+        },
+        {
+          "id": 87088,
+          "name": "Игрок против ИИ",
+          "slug": "igrok-protiv-ii",
+          "language": "rus",
+          "games_count": 5701,
+          "image_background": "https://media.rawg.io/media/games/eac/eac17db790a988f47e5700d176497694.jpg"
+        }
+      ],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/screenshots/5a8/5a824cab8db6be27086107ebf05966f1.jpg"
+        },
+        {
+          "id": 4326617,
+          "image": "https://media.rawg.io/media/screenshots/a80/a80d4017000c1eb5592be47c160cdd3c.jpg"
+        },
+        {
+          "id": 4326618,
+          "image": "https://media.rawg.io/media/screenshots/a2c/a2cdd1b38a0a3da117840cb2e53a6973.jpg"
+        },
+        {
+          "id": 4326619,
+          "image": "https://media.rawg.io/media/screenshots/e76/e76048292e0f24b1071c7d60424955e3.jpg"
+        },
+        {
+          "id": 4326620,
+          "image": "https://media.rawg.io/media/screenshots/d60/d605db725ef9f1d973b24aa814c6f43f.jpg"
+        },
+        {
+          "id": 4326621,
+          "image": "https://media.rawg.io/media/screenshots/5a8/5a824cab8db6be27086107ebf05966f1.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Indie",
+          "slug": "indie"
+        },
+        {
+          "id": 3,
+          "name": "Adventure",
+          "slug": "adventure"
+        },
+        {
+          "id": 4,
+          "name": "Action",
+          "slug": "action"
+        },
+        {
+          "id": 14,
+          "name": "Simulation",
+          "slug": "simulation"
+        }
+      ]
+    },
+    {
+      "slug": "pheles-rebirth",
+      "name": "Pheles Rebirth",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "stores": [
+        {
+          "store": {
+            "id": 1,
+            "name": "Steam",
+            "slug": "steam"
+          }
+        }
+      ],
+      "released": "2026-11-23",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/screenshots/31f/31fa01032b9122c4329089e126eac340.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 0,
+      "added_by_status": null,
+      "metacritic": null,
+      "suggestions_count": 0,
+      "updated": "2026-11-28T03:50:46",
+      "id": 1021014,
+      "score": null,
+      "clip": null,
+      "tags": [
+        {
+          "id": 31,
+          "name": "Singleplayer",
+          "slug": "singleplayer",
+          "language": "eng",
+          "games_count": 252556,
+          "image_background": "https://media.rawg.io/media/games/34b/34b1f1850a1c06fd971bc6ab3ac0ce0e.jpg"
+        },
+        {
+          "id": 42396,
+          "name": "Для одного игрока",
+          "slug": "dlia-odnogo-igroka",
+          "language": "rus",
+          "games_count": 72071,
+          "image_background": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+        },
+        {
+          "id": 40847,
+          "name": "Steam Achievements",
+          "slug": "steam-achievements",
+          "language": "eng",
+          "games_count": 52673,
+          "image_background": "https://media.rawg.io/media/games/198/1988a337305e008b41d7f536ce9b73f6.jpg"
+        },
+        {
+          "id": 42398,
+          "name": "Инди",
+          "slug": "indi-2",
+          "language": "rus",
+          "games_count": 69821,
+          "image_background": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg"
+        },
+        {
+          "id": 40836,
+          "name": "Full controller support",
+          "slug": "full-controller-support",
+          "language": "eng",
+          "games_count": 24479,
+          "image_background": "https://media.rawg.io/media/games/4be/4be6a6ad0364751a96229c56bf69be59.jpg"
+        },
+        {
+          "id": 40849,
+          "name": "Steam Cloud",
+          "slug": "steam-cloud",
+          "language": "eng",
+          "games_count": 26329,
+          "image_background": "https://media.rawg.io/media/games/310/3106b0e012271c5ffb16497b070be739.jpg"
+        },
+        {
+          "id": 42394,
+          "name": "Глубокий сюжет",
+          "slug": "glubokii-siuzhet",
+          "language": "rus",
+          "games_count": 18422,
+          "image_background": "https://media.rawg.io/media/games/8d6/8d69eb6c32ed6acfd75f82d532144993.jpg"
+        },
+        {
+          "id": 24,
+          "name": "RPG",
+          "slug": "rpg",
+          "language": "eng",
+          "games_count": 26986,
+          "image_background": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+        },
+        {
+          "id": 42412,
+          "name": "Ролевая игра",
+          "slug": "rolevaia-igra",
+          "language": "rus",
+          "games_count": 23350,
+          "image_background": "https://media.rawg.io/media/games/d0f/d0f91fe1d92332147e5db74e207cfc7a.jpg"
+        },
+        {
+          "id": 118,
+          "name": "Story Rich",
+          "slug": "story-rich",
+          "language": "eng",
+          "games_count": 27567,
+          "image_background": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg"
+        },
+        {
+          "id": 45,
+          "name": "2D",
+          "slug": "2d",
+          "language": "eng",
+          "games_count": 208615,
+          "image_background": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg"
+        },
+        {
+          "id": 42480,
+          "name": "Фэнтези",
+          "slug": "fentezi",
+          "language": "rus",
+          "games_count": 16974,
+          "image_background": "https://media.rawg.io/media/games/d1a/d1a2e99ade53494c6330a0ed945fe823.jpg"
+        },
+        {
+          "id": 64,
+          "name": "Fantasy",
+          "slug": "fantasy",
+          "language": "eng",
+          "games_count": 33251,
+          "image_background": "https://media.rawg.io/media/games/b6b/b6b20bfc4b34e312dbc8aac53c95a348.jpg"
+        },
+        {
+          "id": 189,
+          "name": "Female Protagonist",
+          "slug": "female-protagonist",
+          "language": "eng",
+          "games_count": 15691,
+          "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+        },
+        {
+          "id": 42407,
+          "name": "Аниме",
+          "slug": "anime-2",
+          "language": "rus",
+          "games_count": 13124,
+          "image_background": "https://media.rawg.io/media/games/c40/c40f9f0a3d1b4601a7a44d230c95f126.jpg"
+        },
+        {
+          "id": 134,
+          "name": "Anime",
+          "slug": "anime",
+          "language": "eng",
+          "games_count": 17263,
+          "image_background": "https://media.rawg.io/media/games/fd7/fd794a9f0ffe816038d981b3acc3eec9.jpg"
+        },
+        {
+          "id": 42487,
+          "name": "Слэшер",
+          "slug": "slesher",
+          "language": "rus",
+          "games_count": 3911,
+          "image_background": "https://media.rawg.io/media/games/33d/33df5a032898b8ab7e3773c7a5f1d336.jpg"
+        },
+        {
+          "id": 42586,
+          "name": "Милая",
+          "slug": "milaia",
+          "language": "rus",
+          "games_count": 19235,
+          "image_background": "https://media.rawg.io/media/games/e44/e445335e611b4ccf03af71fffcbd30a4.jpg"
+        },
+        {
+          "id": 68,
+          "name": "Hack and Slash",
+          "slug": "hack-and-slash",
+          "language": "eng",
+          "games_count": 5406,
+          "image_background": "https://media.rawg.io/media/games/af7/af7a831001c5c32c46e950cc883b8cb7.jpg"
+        },
+        {
+          "id": 88,
+          "name": "Cute",
+          "slug": "cute",
+          "language": "eng",
+          "games_count": 40160,
+          "image_background": "https://media.rawg.io/media/games/a50/a505bccdcfdc79970a93574c747f6e0d.jpg"
+        },
+        {
+          "id": 89,
+          "name": "Historical",
+          "slug": "historical",
+          "language": "eng",
+          "games_count": 4038,
+          "image_background": "https://media.rawg.io/media/games/9f1/9f189c639f70f91166df415811a8b525.jpg"
+        },
+        {
+          "id": 42391,
+          "name": "Средневековье",
+          "slug": "srednevekove",
+          "language": "rus",
+          "games_count": 5122,
+          "image_background": "https://media.rawg.io/media/games/330/330952c1726bbb56fc3b9f8a8c83ab1d.jpg"
+        },
+        {
+          "id": 66,
+          "name": "Medieval",
+          "slug": "medieval",
+          "language": "eng",
+          "games_count": 8194,
+          "image_background": "https://media.rawg.io/media/games/ccd/ccd40e8f86c0ae10a082b610d31d4475.jpg"
+        },
+        {
+          "id": 233,
+          "name": "JRPG",
+          "slug": "jrpg",
+          "language": "eng",
+          "games_count": 5317,
+          "image_background": "https://media.rawg.io/media/games/d89/d89bd0cf4fcdc10820892980cbba0f49.jpg"
+        },
+        {
+          "id": 42514,
+          "name": "Японская ролевая игра",
+          "slug": "iaponskaia-rolevaia-igra",
+          "language": "rus",
+          "games_count": 3643,
+          "image_background": "https://media.rawg.io/media/games/b92/b924c4beeed6617201d5d91511cfcf8e.jpg"
+        },
+        {
+          "id": 171,
+          "name": "PvE",
+          "slug": "pve",
+          "language": "eng",
+          "games_count": 8216,
+          "image_background": "https://media.rawg.io/media/screenshots/c41/c41d38ea6b8428adb64824df2a1a0a26.jpg"
+        },
+        {
+          "id": 42691,
+          "name": "Эмоциональная",
+          "slug": "emotsionalnaia",
+          "language": "rus",
+          "games_count": 4541,
+          "image_background": "https://media.rawg.io/media/games/a9c/a9c789951de65da545d51f664b4f2ce0.jpg"
+        },
+        {
+          "id": 205,
+          "name": "Lore-Rich",
+          "slug": "lore-rich",
+          "language": "eng",
+          "games_count": 2301,
+          "image_background": "https://media.rawg.io/media/screenshots/871/87167cbda7085dbeb98bfc92c19d5a42.jpg"
+        },
+        {
+          "id": 42594,
+          "name": "Проработанная вселенная",
+          "slug": "prorabotannaia-vselennaia",
+          "language": "rus",
+          "games_count": 2328,
+          "image_background": "https://media.rawg.io/media/games/7cf/7cfc9220b401b7a300e409e539c9afd5.jpg"
+        },
+        {
+          "id": 187,
+          "name": "Demons",
+          "slug": "demons",
+          "language": "eng",
+          "games_count": 3536,
+          "image_background": "https://media.rawg.io/media/screenshots/601/601a7eb90b02a424090f9a67dbc316d3.jpg"
+        },
+        {
+          "id": 572,
+          "name": "Emotional",
+          "slug": "emotional",
+          "language": "eng",
+          "games_count": 4656,
+          "image_background": "https://media.rawg.io/media/games/4be/4be6a6ad0364751a96229c56bf69be59.jpg"
+        },
+        {
+          "id": 91686,
+          "name": "Family Sharing",
+          "slug": "family-sharing",
+          "language": "eng",
+          "games_count": 30705,
+          "image_background": "https://media.rawg.io/media/games/003/0033ae7d21418ff5a7807ab2c7d90247.jpg"
+        },
+        {
+          "id": 42545,
+          "name": "Демоны",
+          "slug": "demony",
+          "language": "rus",
+          "games_count": 2669,
+          "image_background": "https://media.rawg.io/media/games/34e/34eb79862b32835924d999d575e08202.jpg"
+        },
+        {
+          "id": 42625,
+          "name": "Партийная ролевая игра",
+          "slug": "partiinaia-rolevaia-igra",
+          "language": "rus",
+          "games_count": 1670,
+          "image_background": "https://media.rawg.io/media/games/dc0/dc0926d3f84ffbcc00968fe8a6f0aed3.jpg"
+        },
+        {
+          "id": 59643,
+          "name": "Протагонистка",
+          "slug": "protagonistka",
+          "language": "eng",
+          "games_count": 8162,
+          "image_background": "https://media.rawg.io/media/games/5a9/5a9e785af72ae88026380f7987f23d90.jpg"
+        },
+        {
+          "id": 206,
+          "name": "Party-Based RPG",
+          "slug": "party-based-rpg",
+          "language": "eng",
+          "games_count": 1617,
+          "image_background": "https://media.rawg.io/media/games/6c0/6c00ee85d1344f58c469e8e47fd8ae7c.jpg"
+        },
+        {
+          "id": 108,
+          "name": "Mythology",
+          "slug": "mythology",
+          "language": "eng",
+          "games_count": 2543,
+          "image_background": "https://media.rawg.io/media/games/a1f/a1f93b9b287a0808161a35952635867e.jpg"
+        },
+        {
+          "id": 42610,
+          "name": "Мифология",
+          "slug": "mifologiia",
+          "language": "rus",
+          "games_count": 1519,
+          "image_background": "https://media.rawg.io/media/screenshots/d80/d80c04d1e76c1b53141c2b72ffaafdfb.jpg"
+        },
+        {
+          "id": 87088,
+          "name": "Игрок против ИИ",
+          "slug": "igrok-protiv-ii",
+          "language": "rus",
+          "games_count": 5701,
+          "image_background": "https://media.rawg.io/media/games/eac/eac17db790a988f47e5700d176497694.jpg"
+        },
+        {
+          "id": 66539,
+          "name": "Историческая",
+          "slug": "istoricheskaia",
+          "language": "rus",
+          "games_count": 2297,
+          "image_background": "https://media.rawg.io/media/screenshots/134/134f4dcf1bb8c7f471ab1037dc533158.jpg"
+        },
+        {
+          "id": 49950,
+          "name": "Card Battler",
+          "slug": "card-battler",
+          "language": "eng",
+          "games_count": 1823,
+          "image_background": "https://media.rawg.io/media/screenshots/3f5/3f58a7b2a2b290994eb798eb72ca3fb2.jpg"
+        },
+        {
+          "id": 58417,
+          "name": "Карточный баттлер",
+          "slug": "kartochnyi-battler",
+          "language": "rus",
+          "games_count": 1759,
+          "image_background": "https://media.rawg.io/media/screenshots/06f/06fa9a33188522273623ef314ec4fc3b.jpg"
+        },
+        {
+          "id": 92227,
+          "name": "Custom Volume Controls",
+          "slug": "custom-volume-controls",
+          "language": "eng",
+          "games_count": 3979,
+          "image_background": "https://media.rawg.io/media/games/96b/96bb45a0f2d767dc62f44ae77f5a2387.jpg"
+        },
+        {
+          "id": 92225,
+          "name": "Playable without Timed Input",
+          "slug": "playable-without-timed-input",
+          "language": "eng",
+          "games_count": 4086,
+          "image_background": "https://media.rawg.io/media/games/247/24729748f277156a9f6a80c6c829a668.jpg"
+        },
+        {
+          "id": 92226,
+          "name": "Save Anytime",
+          "slug": "save-anytime",
+          "language": "eng",
+          "games_count": 2216,
+          "image_background": "https://media.rawg.io/media/games/adb/adbb4ab0ecc7fc37e8dec23ec5db7154.jpg"
+        },
+        {
+          "id": 92232,
+          "name": "Keyboard Only Option",
+          "slug": "keyboard-only-option",
+          "language": "eng",
+          "games_count": 1309,
+          "image_background": "https://media.rawg.io/media/games/315/315d9e69af46bd985ed2dee284a8c0ac.jpg"
+        },
+        {
+          "id": 92229,
+          "name": "Mouse Only Option",
+          "slug": "mouse-only-option",
+          "language": "eng",
+          "games_count": 1940,
+          "image_background": "https://media.rawg.io/media/screenshots/6cc/6cc9f3450c4e33cb7b772a56b71c24b7.jpg"
+        },
+        {
+          "id": 92482,
+          "name": "#category_playable_at_your_own_pace",
+          "slug": "category_playable_at_your_own_pace",
+          "language": "eng",
+          "games_count": 151,
+          "image_background": "https://media.rawg.io/media/screenshots/7b5/7b5e72ce06152ee53de67f987a93a2ee.jpg"
+        },
+        {
+          "id": 92455,
+          "name": "Gamepad Recommended",
+          "slug": "gamepad-recommended",
+          "language": "eng",
+          "games_count": 65,
+          "image_background": "https://media.rawg.io/media/screenshots/7df/7dff8516a5953c7c27c93ad7e5f8b0eb.jpg"
+        }
+      ],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/screenshots/31f/31fa01032b9122c4329089e126eac340.jpg"
+        },
+        {
+          "id": 4326640,
+          "image": "https://media.rawg.io/media/screenshots/bec/becc3d0461b542d310f28b4a69946aad.jpg"
+        },
+        {
+          "id": 4326641,
+          "image": "https://media.rawg.io/media/screenshots/537/537fb5a889be686f214f46eb346be05c.jpg"
+        },
+        {
+          "id": 4326642,
+          "image": "https://media.rawg.io/media/screenshots/14d/14de7615b3e35de70fa742f9e6b4920b.jpg"
+        },
+        {
+          "id": 4326643,
+          "image": "https://media.rawg.io/media/screenshots/1d1/1d157ed32b6b4b486781dd0e85d115c3.jpg"
+        },
+        {
+          "id": 4326644,
+          "image": "https://media.rawg.io/media/screenshots/30d/30d3b8853b8c7b090d197d9fcadb2feb.jpg"
+        },
+        {
+          "id": 4326645,
+          "image": "https://media.rawg.io/media/screenshots/890/89058cc15200ab43e11d03ab6227f38a.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Indie",
+          "slug": "indie"
+        },
+        {
+          "id": 5,
+          "name": "RPG",
+          "slug": "role-playing-games-rpg"
+        }
+      ]
+    },
+    {
+      "slug": "deluge-raintime",
+      "name": "Deluge: Raintime",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        },
+        {
+          "platform": {
+            "id": 5,
+            "name": "macOS",
+            "slug": "macos"
+          }
+        },
+        {
+          "platform": {
+            "id": 6,
+            "name": "Linux",
+            "slug": "linux"
+          }
+        }
+      ],
+      "stores": [
+        {
+          "store": {
+            "id": 1,
+            "name": "Steam",
+            "slug": "steam"
+          }
+        }
+      ],
+      "released": "2026-11-20",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/screenshots/00e/00e77639e3b8a2b81ec079f8a03b2564.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 0,
+      "added_by_status": null,
+      "metacritic": null,
+      "suggestions_count": 0,
+      "updated": "2026-11-24T05:30:24",
+      "id": 1020993,
+      "score": null,
+      "clip": null,
+      "tags": [
+        {
+          "id": 31,
+          "name": "Singleplayer",
+          "slug": "singleplayer",
+          "language": "eng",
+          "games_count": 252555,
+          "image_background": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
+        },
+        {
+          "id": 42396,
+          "name": "Для одного игрока",
+          "slug": "dlia-odnogo-igroka",
+          "language": "rus",
+          "games_count": 72070,
+          "image_background": "https://media.rawg.io/media/games/b8c/b8c243eaa0fbac8115e0cdccac3f91dc.jpg"
+        },
+        {
+          "id": 42392,
+          "name": "Приключение",
+          "slug": "prikliuchenie",
+          "language": "rus",
+          "games_count": 49771,
+          "image_background": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
+        },
+        {
+          "id": 42398,
+          "name": "Инди",
+          "slug": "indi-2",
+          "language": "rus",
+          "games_count": 69820,
+          "image_background": "https://media.rawg.io/media/games/f99/f9979698c43fd84c3ab69280576dd3af.jpg"
+        },
+        {
+          "id": 40849,
+          "name": "Steam Cloud",
+          "slug": "steam-cloud",
+          "language": "eng",
+          "games_count": 26328,
+          "image_background": "https://media.rawg.io/media/games/5c0/5c0dd63002cb23f804aab327d40ef119.jpg"
+        },
+        {
+          "id": 42394,
+          "name": "Глубокий сюжет",
+          "slug": "glubokii-siuzhet",
+          "language": "rus",
+          "games_count": 18421,
+          "image_background": "https://media.rawg.io/media/games/da1/da1b267764d77221f07a4386b6548e5a.jpg"
+        },
+        {
+          "id": 118,
+          "name": "Story Rich",
+          "slug": "story-rich",
+          "language": "eng",
+          "games_count": 27566,
+          "image_background": "https://media.rawg.io/media/games/b8c/b8c243eaa0fbac8115e0cdccac3f91dc.jpg"
+        },
+        {
+          "id": 42429,
+          "name": "От первого лица",
+          "slug": "ot-pervogo-litsa",
+          "language": "rus",
+          "games_count": 16807,
+          "image_background": "https://media.rawg.io/media/games/c80/c80bcf321da44d69b18a06c04d942662.jpg"
+        },
+        {
+          "id": 8,
+          "name": "First-Person",
+          "slug": "first-person",
+          "language": "eng",
+          "games_count": 37733,
+          "image_background": "https://media.rawg.io/media/games/fc1/fc1307a2774506b5bd65d7e8424664a7.jpg"
+        },
+        {
+          "id": 45,
+          "name": "2D",
+          "slug": "2d",
+          "language": "eng",
+          "games_count": 208614,
+          "image_background": "https://media.rawg.io/media/games/234/23410661770ae13eac11066980834367.jpg"
+        },
+        {
+          "id": 16,
+          "name": "Horror",
+          "slug": "horror",
+          "language": "eng",
+          "games_count": 49467,
+          "image_background": "https://media.rawg.io/media/games/63f/63f0e68688cad279ed38cde931dbfcdb.jpg"
+        },
+        {
+          "id": 42413,
+          "name": "Симулятор",
+          "slug": "simuliator",
+          "language": "rus",
+          "games_count": 26641,
+          "image_background": "https://media.rawg.io/media/games/dd5/dd50d4266915d56dd5b63ae1bf72606a.jpg"
+        },
+        {
+          "id": 79,
+          "name": "Free to Play",
+          "slug": "free-to-play",
+          "language": "eng",
+          "games_count": 10084,
+          "image_background": "https://media.rawg.io/media/games/a91/a911f0a91991469e398fa70091507a5b.jpg"
+        },
+        {
+          "id": 42538,
+          "name": "Бесплатная игра",
+          "slug": "besplatnaia-igra",
+          "language": "rus",
+          "games_count": 10070,
+          "image_background": "https://media.rawg.io/media/games/98c/98cd77a9f61b31a6ddab1670b079c841.jpg"
+        },
+        {
+          "id": 42411,
+          "name": "Ранний доступ",
+          "slug": "rannii-dostup",
+          "language": "rus",
+          "games_count": 19269,
+          "image_background": "https://media.rawg.io/media/games/095/0953bf01cd4e4dd204aba85489ac9868.jpg"
+        },
+        {
+          "id": 14,
+          "name": "Early Access",
+          "slug": "early-access",
+          "language": "eng",
+          "games_count": 19738,
+          "image_background": "https://media.rawg.io/media/games/238/238e2b2b24c9838626700c69cacf1e3a.jpg"
+        },
+        {
+          "id": 42407,
+          "name": "Аниме",
+          "slug": "anime-2",
+          "language": "rus",
+          "games_count": 13123,
+          "image_background": "https://media.rawg.io/media/games/a38/a3857b2445c70ac5dbe73b210a827ad8.jpg"
+        },
+        {
+          "id": 134,
+          "name": "Anime",
+          "slug": "anime",
+          "language": "eng",
+          "games_count": 17262,
+          "image_background": "https://media.rawg.io/media/games/a32/a32c9c299488ca99afc3fcea605a7718.jpg"
+        },
+        {
+          "id": 42390,
+          "name": "Решения с последствиями",
+          "slug": "resheniia-s-posledstviiami",
+          "language": "rus",
+          "games_count": 8786,
+          "image_background": "https://media.rawg.io/media/screenshots/8f0/8f0b94922ad5e59968852649697b2643.jpg"
+        },
+        {
+          "id": 42556,
+          "name": "Тайна",
+          "slug": "taina",
+          "language": "rus",
+          "games_count": 8506,
+          "image_background": "https://media.rawg.io/media/games/813/813f9dab418a3d549f8b9ad8ef2f3d9c.jpg"
+        },
+        {
+          "id": 117,
+          "name": "Mystery",
+          "slug": "mystery",
+          "language": "eng",
+          "games_count": 16667,
+          "image_background": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg"
+        },
+        {
+          "id": 145,
+          "name": "Choices Matter",
+          "slug": "choices-matter",
+          "language": "eng",
+          "games_count": 8575,
+          "image_background": "https://media.rawg.io/media/games/d8f/d8f3b28fc747ed6f92943cdd33fb91b5.jpeg"
+        },
+        {
+          "id": 42393,
+          "name": "Визуальная новелла",
+          "slug": "vizualnaia-novella",
+          "language": "rus",
+          "games_count": 10305,
+          "image_background": "https://media.rawg.io/media/games/3b5/3b56220d6038b8b1ad66c4d05ef95215.jpg"
+        },
+        {
+          "id": 90,
+          "name": "Visual Novel",
+          "slug": "visual-novel",
+          "language": "eng",
+          "games_count": 10169,
+          "image_background": "https://media.rawg.io/media/screenshots/02c/02c492df578b8eedbde3e4379f9f536a.jpg"
+        },
+        {
+          "id": 91686,
+          "name": "Family Sharing",
+          "slug": "family-sharing",
+          "language": "eng",
+          "games_count": 30704,
+          "image_background": "https://media.rawg.io/media/games/4b7/4b7716ece99ad9d65747f580c0399237.jpg"
+        },
+        {
+          "id": 222,
+          "name": "Choose Your Own Adventure",
+          "slug": "choose-your-own-adventure",
+          "language": "eng",
+          "games_count": 5209,
+          "image_background": "https://media.rawg.io/media/games/4a0/4a0c82a355ccf7c9d192de0c4f983af8.jpg"
+        },
+        {
+          "id": 42536,
+          "name": "Лавкрафт",
+          "slug": "lavkraft",
+          "language": "rus",
+          "games_count": 982,
+          "image_background": "https://media.rawg.io/media/games/b54/b54598d1d5cc31899f4f0a7e3122a7b0.jpg"
+        },
+        {
+          "id": 42655,
+          "name": "Психологическая",
+          "slug": "psikhologicheskaia",
+          "language": "rus",
+          "games_count": 2782,
+          "image_background": "https://media.rawg.io/media/screenshots/65c/65c8b501f8c2a9c9386411d7b5210934.jpg"
+        },
+        {
+          "id": 285,
+          "name": "Psychological",
+          "slug": "psychological",
+          "language": "eng",
+          "games_count": 2884,
+          "image_background": "https://media.rawg.io/media/games/10b/10bbea9e3307778dd9a4dce704aede2e.jpg"
+        },
+        {
+          "id": 47,
+          "name": "Lovecraftian",
+          "slug": "lovecraftian",
+          "language": "eng",
+          "games_count": 974,
+          "image_background": "https://media.rawg.io/media/games/25e/25ee259fb2926db1abb8dadddf7ad4bc.jpg"
+        },
+        {
+          "id": 309,
+          "name": "Dynamic Narration",
+          "slug": "dynamic-narration",
+          "language": "eng",
+          "games_count": 686,
+          "image_background": "https://media.rawg.io/media/screenshots/8f0/8f0b94922ad5e59968852649697b2643.jpg"
+        },
+        {
+          "id": 42640,
+          "name": "Философская",
+          "slug": "filosofskaia",
+          "language": "rus",
+          "games_count": 1303,
+          "image_background": "https://media.rawg.io/media/screenshots/637/6371815cb6af854220b1e2dd2e2af15f.jpg"
+        },
+        {
+          "id": 42646,
+          "name": "Беседы",
+          "slug": "besedy",
+          "language": "rus",
+          "games_count": 2777,
+          "image_background": "https://media.rawg.io/media/games/fa8/fa82bd27f3b93ec4dc34572126736bc5.jpg"
+        },
+        {
+          "id": 66540,
+          "name": "Выбери себе приключение",
+          "slug": "vyberi-sebe-prikliuchenie",
+          "language": "rus",
+          "games_count": 4505,
+          "image_background": "https://media.rawg.io/media/games/1fa/1fa542171e580af49fabd094bd232659.jpg"
+        },
+        {
+          "id": 1452,
+          "name": "philosophical",
+          "slug": "philosophical",
+          "language": "eng",
+          "games_count": 1280,
+          "image_background": "https://media.rawg.io/media/screenshots/a79/a792798ea5a09767c334aae7d84aeb2e.jpg"
+        },
+        {
+          "id": 92227,
+          "name": "Custom Volume Controls",
+          "slug": "custom-volume-controls",
+          "language": "eng",
+          "games_count": 3978,
+          "image_background": "https://media.rawg.io/media/screenshots/ebf/ebfd656e5006cb0197a298cca8f66034.jpg"
+        },
+        {
+          "id": 92225,
+          "name": "Playable without Timed Input",
+          "slug": "playable-without-timed-input",
+          "language": "eng",
+          "games_count": 4085,
+          "image_background": "https://media.rawg.io/media/games/98d/98df14a435c45786691da088a9676c1a.jpg"
+        },
+        {
+          "id": 92231,
+          "name": "Camera Comfort",
+          "slug": "camera-comfort",
+          "language": "eng",
+          "games_count": 1272,
+          "image_background": "https://media.rawg.io/media/games/5ac/5ac8ac51ecb538c8c5859ef8510e79d7.jpg"
+        },
+        {
+          "id": 92226,
+          "name": "Save Anytime",
+          "slug": "save-anytime",
+          "language": "eng",
+          "games_count": 2215,
+          "image_background": "https://media.rawg.io/media/screenshots/63a/63a44e608bd5c98d993ae94441d28004.jpg"
+        },
+        {
+          "id": 74998,
+          "name": "Динамическое повествование",
+          "slug": "dinamicheskoe-povestvovanie",
+          "language": "rus",
+          "games_count": 540,
+          "image_background": "https://media.rawg.io/media/games/1ec/1ec196fc63bc5ea94a8b7da52daa9f5f.jpg"
+        },
+        {
+          "id": 92233,
+          "name": "Color Alternatives",
+          "slug": "color-alternatives",
+          "language": "eng",
+          "games_count": 659,
+          "image_background": "https://media.rawg.io/media/games/dcc/dcc38d78ab1f1a90fdc4ba1bea3a73ff.jpg"
+        },
+        {
+          "id": 92232,
+          "name": "Keyboard Only Option",
+          "slug": "keyboard-only-option",
+          "language": "eng",
+          "games_count": 1308,
+          "image_background": "https://media.rawg.io/media/screenshots/06b/06b000c07c972c86ac51d9e1b47f4008.jpg"
+        },
+        {
+          "id": 92229,
+          "name": "Mouse Only Option",
+          "slug": "mouse-only-option",
+          "language": "eng",
+          "games_count": 1939,
+          "image_background": "https://media.rawg.io/media/screenshots/c94/c94b77c2438ecec8e51eb2031d1829b4_P8Ykm3H.jpg"
+        },
+        {
+          "id": 92230,
+          "name": "Touch Only Option",
+          "slug": "touch-only-option",
+          "language": "eng",
+          "games_count": 464,
+          "image_background": "https://media.rawg.io/media/screenshots/d41/d41e99ea629ca93880c0029687dffd7d.jpg"
+        },
+        {
+          "id": 92240,
+          "name": "Narrated Game Menus",
+          "slug": "narrated-game-menus",
+          "language": "eng",
+          "games_count": 119,
+          "image_background": "https://media.rawg.io/media/screenshots/0a5/0a5b9f137cd02fdd0f4cd32a1f3618d3.jpg"
+        },
+        {
+          "id": 92445,
+          "name": "Dialogue Heavy",
+          "slug": "dialogue-heavy-2",
+          "language": "eng",
+          "games_count": 64,
+          "image_background": "https://media.rawg.io/media/screenshots/4a6/4a6dbaaa46a25eff84a7c5ef04286401.jpg"
+        }
+      ],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/screenshots/00e/00e77639e3b8a2b81ec079f8a03b2564.jpg"
+        },
+        {
+          "id": 4326553,
+          "image": "https://media.rawg.io/media/screenshots/6ac/6aceb6046e9f783c6f75e136655ec2e9.jpg"
+        },
+        {
+          "id": 4326554,
+          "image": "https://media.rawg.io/media/screenshots/9a3/9a355ee4a30b383563507876d4aa054a.jpg"
+        },
+        {
+          "id": 4326555,
+          "image": "https://media.rawg.io/media/screenshots/13b/13b94ea2795e5b0191a7747f6a0b08d4.jpg"
+        },
+        {
+          "id": 4326556,
+          "image": "https://media.rawg.io/media/screenshots/3f6/3f691be41c5594a041d47de795e38425.jpg"
+        },
+        {
+          "id": 4326557,
+          "image": "https://media.rawg.io/media/screenshots/4b3/4b3fd3d621595b7cf9de492ec4e6f8fc.jpg"
+        },
+        {
+          "id": 4326558,
+          "image": "https://media.rawg.io/media/screenshots/bea/beab3b4e24c4fdb91a9e934504cc6ace.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        },
+        {
+          "platform": {
+            "id": 5,
+            "name": "Apple Macintosh",
+            "slug": "mac"
+          }
+        },
+        {
+          "platform": {
+            "id": 6,
+            "name": "Linux",
+            "slug": "linux"
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Indie",
+          "slug": "indie"
+        },
+        {
+          "id": 3,
+          "name": "Adventure",
+          "slug": "adventure"
+        },
+        {
+          "id": 14,
+          "name": "Simulation",
+          "slug": "simulation"
+        }
+      ]
+    },
+    {
+      "slug": "grand-theft-aito-vi",
+      "name": "Grand Theft Auto VI",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 187,
+            "name": "PlayStation 5",
+            "slug": "playstation5"
+          }
+        },
+        {
+          "platform": {
+            "id": 186,
+            "name": "Xbox Series S/X",
+            "slug": "xbox-series-x"
+          }
+        }
+      ],
+      "stores": [
+        {
+          "store": {
+            "id": 3,
+            "name": "PlayStation Store",
+            "slug": "playstation-store"
+          }
+        }
+      ],
+      "released": "2026-11-19",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg",
+      "rating": 3.87,
+      "rating_top": 5,
+      "ratings": [
+        {
+          "id": 5,
+          "title": "exceptional",
+          "count": 64,
+          "percent": 50.39
+        },
+        {
+          "id": 4,
+          "title": "recommended",
+          "count": 31,
+          "percent": 24.41
+        },
+        {
+          "id": 1,
+          "title": "skip",
+          "count": 24,
+          "percent": 18.9
+        },
+        {
+          "id": 3,
+          "title": "meh",
+          "count": 8,
+          "percent": 6.3
+        }
+      ],
+      "ratings_count": 115,
+      "reviews_text_count": 8,
+      "added": 1000,
+      "added_by_status": {
+        "yet": 114,
+        "owned": 288,
+        "beaten": 19,
+        "toplay": 523,
+        "dropped": 3,
+        "playing": 53
+      },
+      "metacritic": null,
+      "suggestions_count": 496,
+      "updated": "2026-11-27T08:27:54",
+      "id": 972995,
+      "score": null,
+      "clip": null,
+      "tags": [
+        {
+          "id": 31,
+          "name": "Singleplayer",
+          "slug": "singleplayer",
+          "language": "eng",
+          "games_count": 252555,
+          "image_background": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
+        },
+        {
+          "id": 40836,
+          "name": "Full controller support",
+          "slug": "full-controller-support",
+          "language": "eng",
+          "games_count": 24479,
+          "image_background": "https://media.rawg.io/media/games/4be/4be6a6ad0364751a96229c56bf69be59.jpg"
+        },
+        {
+          "id": 13,
+          "name": "Atmospheric",
+          "slug": "atmospheric",
+          "language": "eng",
+          "games_count": 40140,
+          "image_background": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
+        },
+        {
+          "id": 42,
+          "name": "Great Soundtrack",
+          "slug": "great-soundtrack",
+          "language": "eng",
+          "games_count": 3450,
+          "image_background": "https://media.rawg.io/media/games/120/1201a40e4364557b124392ee50317b99.jpg"
+        },
+        {
+          "id": 36,
+          "name": "Open World",
+          "slug": "open-world",
+          "language": "eng",
+          "games_count": 9370,
+          "image_background": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+        },
+        {
+          "id": 4,
+          "name": "Funny",
+          "slug": "funny",
+          "language": "eng",
+          "games_count": 29042,
+          "image_background": "https://media.rawg.io/media/games/10d/10d19e52e5e8415d16a4d344fe711874.jpg"
+        },
+        {
+          "id": 37,
+          "name": "Sandbox",
+          "slug": "sandbox",
+          "language": "eng",
+          "games_count": 8625,
+          "image_background": "https://media.rawg.io/media/games/d69/d69810315bd7e226ea2d21f9156af629.jpg"
+        },
+        {
+          "id": 189,
+          "name": "Female Protagonist",
+          "slug": "female-protagonist",
+          "language": "eng",
+          "games_count": 15691,
+          "image_background": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+        },
+        {
+          "id": 123,
+          "name": "Comedy",
+          "slug": "comedy",
+          "language": "eng",
+          "games_count": 15014,
+          "image_background": "https://media.rawg.io/media/games/af7/af7a831001c5c32c46e950cc883b8cb7.jpg"
+        },
+        {
+          "id": 34,
+          "name": "Violent",
+          "slug": "violent",
+          "language": "eng",
+          "games_count": 7915,
+          "image_background": "https://media.rawg.io/media/games/3ea/3ea3c9bbd940b6cb7f2139e42d3d443f.jpg"
+        },
+        {
+          "id": 150,
+          "name": "Third-Person Shooter",
+          "slug": "third-person-shooter",
+          "language": "eng",
+          "games_count": 4201,
+          "image_background": "https://media.rawg.io/media/games/13a/13a528ac9cf48bbb6be5d35fe029336d.jpg"
+        },
+        {
+          "id": 44,
+          "name": "Nudity",
+          "slug": "nudity",
+          "language": "eng",
+          "games_count": 8910,
+          "image_background": "https://media.rawg.io/media/games/447/4470c1e76f01acfaf5af9c207d1c1c92.jpg"
+        },
+        {
+          "id": 144,
+          "name": "Crime",
+          "slug": "crime",
+          "language": "eng",
+          "games_count": 3307,
+          "image_background": "https://media.rawg.io/media/games/960/960b601d9541cec776c5fa42a00bf6c4.jpg"
+        },
+        {
+          "id": 478,
+          "name": "3rd-Person Perspective",
+          "slug": "3rd-person-perspective",
+          "language": "eng",
+          "games_count": 86,
+          "image_background": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
+        },
+        {
+          "id": 151,
+          "name": "Modern",
+          "slug": "modern",
+          "language": "eng",
+          "games_count": 2330,
+          "image_background": "https://media.rawg.io/media/games/df4/df415b18835f91a1b4db1da294996ee5.jpg"
+        },
+        {
+          "id": 782,
+          "name": "humor",
+          "slug": "humor",
+          "language": "eng",
+          "games_count": 740,
+          "image_background": "https://media.rawg.io/media/games/9cd/9cddf72caf9ca14267121975270149dd.jpg"
+        },
+        {
+          "id": 4541,
+          "name": "criminal",
+          "slug": "criminal",
+          "language": "eng",
+          "games_count": 17,
+          "image_background": "https://media.rawg.io/media/screenshots/75f/75f4ba3ea983ad1f4747877286715d84.jpg"
+        },
+        {
+          "id": 10381,
+          "name": "miami",
+          "slug": "miami",
+          "language": "eng",
+          "games_count": 21,
+          "image_background": "https://media.rawg.io/media/screenshots/33a/33a561d835a01e7b6f3052cb5df52992.jpg"
+        }
+      ],
+      "esrb_rating": {
+        "id": 4,
+        "name": "Mature",
+        "slug": "mature",
+        "name_en": "Mature",
+        "name_ru": "С 17 лет"
+      },
+      "user_game": null,
+      "reviews_count": 127,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg"
+        },
+        {
+          "id": 3978445,
+          "image": "https://media.rawg.io/media/screenshots/c5a/c5a192a8bc1b96d6388272be20af78af.jpg"
+        },
+        {
+          "id": 3978446,
+          "image": "https://media.rawg.io/media/screenshots/598/5983ffe274a237b33e0f0452364fba78.jpg"
+        },
+        {
+          "id": 3978447,
+          "image": "https://media.rawg.io/media/screenshots/384/384241113cb4510774289415d7d6dba1.jpg"
+        },
+        {
+          "id": 3978448,
+          "image": "https://media.rawg.io/media/screenshots/4c4/4c47d5e898bda3ce131a8e73db6fe505.jpg"
+        },
+        {
+          "id": 3978449,
+          "image": "https://media.rawg.io/media/screenshots/db2/db2c206e7896ddc846c60f5d315ecfc3.jpg"
+        },
+        {
+          "id": 3978450,
+          "image": "https://media.rawg.io/media/screenshots/05d/05db79dc3d0b0cc9af3f10135ad78025.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 2,
+            "name": "PlayStation",
+            "slug": "playstation"
+          }
+        },
+        {
+          "platform": {
+            "id": 3,
+            "name": "Xbox",
+            "slug": "xbox"
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": 4,
+          "name": "Action",
+          "slug": "action"
+        }
+      ]
+    }
+  ],
+  "user_platforms": false
+}

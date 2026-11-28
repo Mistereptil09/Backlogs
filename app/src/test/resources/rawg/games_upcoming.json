@@ -1,0 +1,745 @@
+{
+  "count": 37,
+  "next": "https://api.rawg.io/api/games?dates=2026-11-29%2C2027-11-28&ordering=released&page=2&page_size=5",
+  "previous": null,
+  "results": [
+    {
+      "slug": "beautiful-light",
+      "name": "Beautiful Light",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "stores": [
+        {
+          "store": {
+            "id": 1,
+            "name": "Steam",
+            "slug": "steam"
+          }
+        }
+      ],
+      "released": "2026-12-01",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/screenshots/3c5/3c511506ba31902bbdcbf963219ef77c.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 7,
+      "added_by_status": {
+        "owned": 1,
+        "beaten": 1,
+        "toplay": 5
+      },
+      "metacritic": null,
+      "suggestions_count": 54,
+      "updated": "2025-03-04T14:01:41",
+      "id": 998661,
+      "score": null,
+      "clip": null,
+      "tags": [],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/screenshots/3c5/3c511506ba31902bbdcbf963219ef77c.jpg"
+        },
+        {
+          "id": 4168159,
+          "image": "https://media.rawg.io/media/screenshots/3c5/3c511506ba31902bbdcbf963219ef77c.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": 51,
+          "name": "Indie",
+          "slug": "indie"
+        },
+        {
+          "id": 2,
+          "name": "Shooter",
+          "slug": "shooter"
+        },
+        {
+          "id": 10,
+          "name": "Strategy",
+          "slug": "strategy"
+        }
+      ]
+    },
+    {
+      "slug": "sombras-negative-frames",
+      "name": "SOMBRAS: negative frames",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "stores": [
+        {
+          "store": {
+            "id": 5,
+            "name": "GOG",
+            "slug": "gog"
+          }
+        }
+      ],
+      "released": "2026-12-02",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 0,
+      "added_by_status": null,
+      "metacritic": null,
+      "suggestions_count": 0,
+      "updated": "2026-08-07T18:26:25",
+      "id": 1019381,
+      "score": null,
+      "clip": null,
+      "tags": [
+        {
+          "id": 16,
+          "name": "Horror",
+          "slug": "horror",
+          "language": "eng",
+          "games_count": 49350,
+          "image_background": "https://media.rawg.io/media/games/da1/da1b267764d77221f07a4386b6548e5a.jpg"
+        },
+        {
+          "id": 41,
+          "name": "Dark",
+          "slug": "dark",
+          "language": "eng",
+          "games_count": 18833,
+          "image_background": "https://media.rawg.io/media/games/4e6/4e6e8e7f50c237d76f38f3c885dae3d2.jpg"
+        },
+        {
+          "id": 820,
+          "name": "secrets",
+          "slug": "secrets",
+          "language": "eng",
+          "games_count": 3454,
+          "image_background": "https://media.rawg.io/media/screenshots/d86/d860ad3ffad8a9a580067185fc77d093.jpg"
+        },
+        {
+          "id": 1652,
+          "name": "night",
+          "slug": "night",
+          "language": "eng",
+          "games_count": 4505,
+          "image_background": "https://media.rawg.io/media/screenshots/a71/a716436bd36cbea4979b0ad7ecae578d.jpg"
+        },
+        {
+          "id": 3397,
+          "name": "light",
+          "slug": "light",
+          "language": "eng",
+          "games_count": 1751,
+          "image_background": "https://media.rawg.io/media/games/d47/d479582ed0a46496ad34f65c7099d7e5.jpg"
+        },
+        {
+          "id": 3197,
+          "name": "photography",
+          "slug": "photography",
+          "language": "eng",
+          "games_count": 206,
+          "image_background": "https://media.rawg.io/media/screenshots/161/1616a6bd31bda2b529853b0509ff7df0.jpg"
+        },
+        {
+          "id": 5559,
+          "name": "elements",
+          "slug": "elements",
+          "language": "eng",
+          "games_count": 1763,
+          "image_background": "https://media.rawg.io/media/screenshots/a90/a905d3e1aaa514f61d531d5777e3124e.jpg"
+        },
+        {
+          "id": 92376,
+          "name": "Aventure",
+          "slug": "aventure",
+          "language": "eng",
+          "games_count": 181,
+          "image_background": "https://media.rawg.io/media/screenshots/2fe/2fe3ef530407c2b3c460859b8ba7dc26.jpg"
+        },
+        {
+          "id": 1429,
+          "name": "girls",
+          "slug": "girls",
+          "language": "eng",
+          "games_count": 2060,
+          "image_background": "https://media.rawg.io/media/screenshots/ddd/ddd1317550ac8b65b7ceb9668e10f433.jpg"
+        },
+        {
+          "id": 1699,
+          "name": "town",
+          "slug": "town",
+          "language": "eng",
+          "games_count": 755,
+          "image_background": "https://media.rawg.io/media/games/69b/69bb7cc65186b07978fd173138bb02ad.jpg"
+        },
+        {
+          "id": 2504,
+          "name": "occult",
+          "slug": "occult",
+          "language": "eng",
+          "games_count": 111,
+          "image_background": "https://media.rawg.io/media/screenshots/660/6603f984074679eca9049d8329269571.jpg"
+        },
+        {
+          "id": 2593,
+          "name": "camera",
+          "slug": "camera",
+          "language": "eng",
+          "games_count": 1528,
+          "image_background": "https://media.rawg.io/media/screenshots/851/8512cff46087934dbfdf8657ace9fc3f_R2sAN9S.jpg"
+        },
+        {
+          "id": 7231,
+          "name": "roll",
+          "slug": "roll",
+          "language": "eng",
+          "games_count": 561,
+          "image_background": "https://media.rawg.io/media/screenshots/465/465a99c4ebe2efe2cd4aa554d3e2393e_BOvTonW.jpg"
+        }
+      ],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/screenshots/c27/c27aaf1ec5a4156cf93b906f29bb34a3.jpg"
+        },
+        {
+          "id": 4316022,
+          "image": "https://media.rawg.io/media/screenshots/d5f/d5f5bdc4358cc9d6706873a019d40b27.jpg"
+        },
+        {
+          "id": 4316023,
+          "image": "https://media.rawg.io/media/screenshots/de1/de1935518131580a8e965bc5d69b1f86.jpg"
+        },
+        {
+          "id": 4316024,
+          "image": "https://media.rawg.io/media/screenshots/591/59160b65054da9b155bd24f6feb03252.jpg"
+        },
+        {
+          "id": 4316025,
+          "image": "https://media.rawg.io/media/screenshots/161/16122471bef4595bb813407c5341f842.jpg"
+        },
+        {
+          "id": 4316026,
+          "image": "https://media.rawg.io/media/screenshots/a1b/a1b36dccc4b94b8be5b6af6e7f922f98.jpg"
+        },
+        {
+          "id": 4316027,
+          "image": "https://media.rawg.io/media/screenshots/c2e/c2ebfbc8c338a874211d336c0919f118.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "genres": []
+    },
+    {
+      "slug": "thief-the-dark-project-remastered",
+      "name": "Thief: The Dark Project Remastered",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "stores": [
+        {
+          "store": {
+            "id": 5,
+            "name": "GOG",
+            "slug": "gog"
+          }
+        }
+      ],
+      "released": "2026-12-02",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 0,
+      "added_by_status": null,
+      "metacritic": null,
+      "suggestions_count": 0,
+      "updated": "2026-11-07T03:01:36",
+      "id": 1020678,
+      "score": null,
+      "clip": null,
+      "tags": [
+        {
+          "id": 15,
+          "name": "Stealth",
+          "slug": "stealth",
+          "language": "eng",
+          "games_count": 7217,
+          "image_background": "https://media.rawg.io/media/games/f6b/f6bed028b02369d4cab548f4f9337e81.jpg"
+        },
+        {
+          "id": 41,
+          "name": "Dark",
+          "slug": "dark",
+          "language": "eng",
+          "games_count": 18907,
+          "image_background": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg"
+        },
+        {
+          "id": 1465,
+          "name": "combat",
+          "slug": "combat",
+          "language": "eng",
+          "games_count": 16691,
+          "image_background": "https://media.rawg.io/media/games/88a/88af17cc08783ccdd1608ae63c47eeac.jpg"
+        },
+        {
+          "id": 406,
+          "name": "Story",
+          "slug": "story",
+          "language": "eng",
+          "games_count": 11634,
+          "image_background": "https://media.rawg.io/media/screenshots/4f2/4f2246a85225b7a91d63990fe540b7c4.jpg"
+        },
+        {
+          "id": 981,
+          "name": "battle",
+          "slug": "battle",
+          "language": "eng",
+          "games_count": 10736,
+          "image_background": "https://media.rawg.io/media/screenshots/db5/db5ab0d41a2a57274902d32ea8e6f1ec.jpg"
+        },
+        {
+          "id": 3109,
+          "name": "weapons",
+          "slug": "weapons",
+          "language": "eng",
+          "games_count": 2338,
+          "image_background": "https://media.rawg.io/media/games/dc4/dc4d36f790226897c9962534a9f0bbaf.jpg"
+        },
+        {
+          "id": 2326,
+          "name": "explore",
+          "slug": "explore",
+          "language": "eng",
+          "games_count": 3390,
+          "image_background": "https://media.rawg.io/media/games/bfb/bfb28df4f345165327555507c955a62a.jpg"
+        },
+        {
+          "id": 2889,
+          "name": "balance",
+          "slug": "balance",
+          "language": "eng",
+          "games_count": 1716,
+          "image_background": "https://media.rawg.io/media/screenshots/b60/b602391ecffdebcbbfe5802da025b2ae.jpg"
+        },
+        {
+          "id": 3397,
+          "name": "light",
+          "slug": "light",
+          "language": "eng",
+          "games_count": 1755,
+          "image_background": "https://media.rawg.io/media/games/61e/61e3d39225c5761eb51cf035a508a91b.jpg"
+        },
+        {
+          "id": 3626,
+          "name": "treasure",
+          "slug": "treasure",
+          "language": "eng",
+          "games_count": 1886,
+          "image_background": "https://media.rawg.io/media/games/44f/44f1fd0d156a5a6ee47ec00b90441b15.jpg"
+        },
+        {
+          "id": 2075,
+          "name": "sound",
+          "slug": "sound",
+          "language": "eng",
+          "games_count": 10380,
+          "image_background": "https://media.rawg.io/media/screenshots/f8f/f8f0ff80a5a9210d4c3b67c3e48b02c8.jpg"
+        },
+        {
+          "id": 1303,
+          "name": "Shadows",
+          "slug": "shadows",
+          "language": "eng",
+          "games_count": 808,
+          "image_background": "https://media.rawg.io/media/games/74f/74f9ef6926be847d7de2b71413691a92.jpg"
+        },
+        {
+          "id": 3584,
+          "name": "characters",
+          "slug": "characters",
+          "language": "eng",
+          "games_count": 1387,
+          "image_background": "https://media.rawg.io/media/games/1de/1de4a415d8a2856392b227c6cd34e4a3.jpg"
+        },
+        {
+          "id": 6581,
+          "name": "enemies",
+          "slug": "enemies",
+          "language": "eng",
+          "games_count": 2168,
+          "image_background": "https://media.rawg.io/media/screenshots/4ea/4ead5620bbc512d788e651d0f8dac24d.jpg"
+        },
+        {
+          "id": 1617,
+          "name": "gold",
+          "slug": "gold",
+          "language": "eng",
+          "games_count": 877,
+          "image_background": "https://media.rawg.io/media/games/220/220eb5b32d6ce6baf040568e502b0183.jpg"
+        },
+        {
+          "id": 646,
+          "name": "maze",
+          "slug": "maze",
+          "language": "eng",
+          "games_count": 5525,
+          "image_background": "https://media.rawg.io/media/screenshots/452/45212651232aa13fbed24a6a925bf1f5.jpg"
+        },
+        {
+          "id": 9141,
+          "name": "weapon",
+          "slug": "weapon",
+          "language": "eng",
+          "games_count": 546,
+          "image_background": "https://media.rawg.io/media/screenshots/e2a/e2a19df412bc8c0fa699255388fe8026.jpg"
+        },
+        {
+          "id": 2211,
+          "name": "thief",
+          "slug": "thief",
+          "language": "eng",
+          "games_count": 243,
+          "image_background": "https://media.rawg.io/media/screenshots/c43/c4341016f528f08d15a766ba6fe62714.jpg"
+        },
+        {
+          "id": 5082,
+          "name": "revenge",
+          "slug": "revenge",
+          "language": "eng",
+          "games_count": 97,
+          "image_background": "https://media.rawg.io/media/screenshots/878/878193558aca97b9d07d38cee9e16fd4.jpg"
+        },
+        {
+          "id": 5130,
+          "name": "blackjack",
+          "slug": "blackjack",
+          "language": "eng",
+          "games_count": 66,
+          "image_background": "https://media.rawg.io/media/screenshots/12e/12ed4dd5e9b468d6b8b094a4b58ab62e.jpg"
+        }
+      ],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/screenshots/4c9/4c97ab19daed5334875e4af1b10d5732.jpg"
+        },
+        {
+          "id": 4324552,
+          "image": "https://media.rawg.io/media/screenshots/5ff/5ffaaa8152315521faef0719e05b9b23.jpg"
+        },
+        {
+          "id": 4324553,
+          "image": "https://media.rawg.io/media/screenshots/d53/d5322a01d1aea14ffa5fccbdb1220cbd.jpg"
+        },
+        {
+          "id": 4324554,
+          "image": "https://media.rawg.io/media/screenshots/c0b/c0bcf42e5579712341ede5042ebbfac0.jpg"
+        },
+        {
+          "id": 4324555,
+          "image": "https://media.rawg.io/media/screenshots/c02/c027287a7b4fcf046ece35983de90d15.jpg"
+        },
+        {
+          "id": 4324556,
+          "image": "https://media.rawg.io/media/screenshots/5c2/5c22c51da5d4fd87a1a75f765a3a2360.jpg"
+        },
+        {
+          "id": 4324557,
+          "image": "https://media.rawg.io/media/screenshots/d10/d10c073666a2b39da795fef7b4ebe153.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        }
+      ],
+      "genres": []
+    },
+    {
+      "slug": "cronos-lazarus",
+      "name": "Cronos: Lazarus",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        },
+        {
+          "platform": {
+            "id": 187,
+            "name": "PlayStation 5",
+            "slug": "playstation5"
+          }
+        },
+        {
+          "platform": {
+            "id": 186,
+            "name": "Xbox Series S/X",
+            "slug": "xbox-series-x"
+          }
+        }
+      ],
+      "stores": null,
+      "released": "2026-12-03",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 10,
+      "added_by_status": {
+        "yet": 2,
+        "owned": 2,
+        "toplay": 6
+      },
+      "metacritic": null,
+      "suggestions_count": 209,
+      "updated": "2026-10-28T15:55:01",
+      "id": 1018110,
+      "score": null,
+      "clip": null,
+      "tags": [],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg"
+        },
+        {
+          "id": 4307938,
+          "image": "https://media.rawg.io/media/screenshots/298/29860f2aba9dbad985e04dd64f2cb855.jpg"
+        },
+        {
+          "id": 4307939,
+          "image": "https://media.rawg.io/media/screenshots/d44/d448d589f2c3e5fc109d5bc28446f750.jpg"
+        },
+        {
+          "id": 4307940,
+          "image": "https://media.rawg.io/media/screenshots/931/9310c67fb825c90ff9f992c7795c119c.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        },
+        {
+          "platform": {
+            "id": 2,
+            "name": "PlayStation",
+            "slug": "playstation"
+          }
+        },
+        {
+          "platform": {
+            "id": 3,
+            "name": "Xbox",
+            "slug": "xbox"
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": 3,
+          "name": "Adventure",
+          "slug": "adventure"
+        },
+        {
+          "id": 4,
+          "name": "Action",
+          "slug": "action"
+        }
+      ]
+    },
+    {
+      "slug": "rayman-legends-retold",
+      "name": "Rayman Legends Retold",
+      "playtime": 0,
+      "platforms": [
+        {
+          "platform": {
+            "id": 4,
+            "name": "PC",
+            "slug": "pc"
+          }
+        },
+        {
+          "platform": {
+            "id": 187,
+            "name": "PlayStation 5",
+            "slug": "playstation5"
+          }
+        },
+        {
+          "platform": {
+            "id": 186,
+            "name": "Xbox Series S/X",
+            "slug": "xbox-series-x"
+          }
+        }
+      ],
+      "stores": null,
+      "released": "2026-12-03",
+      "tba": false,
+      "background_image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg",
+      "rating": 0.0,
+      "rating_top": 0,
+      "ratings": [],
+      "ratings_count": 0,
+      "reviews_text_count": 0,
+      "added": 28,
+      "added_by_status": {
+        "yet": 6,
+        "owned": 6,
+        "toplay": 16
+      },
+      "metacritic": null,
+      "suggestions_count": 163,
+      "updated": "2026-09-14T16:12:40",
+      "id": 1018059,
+      "score": null,
+      "clip": null,
+      "tags": [],
+      "esrb_rating": null,
+      "user_game": null,
+      "reviews_count": 0,
+      "community_rating": 0,
+      "saturated_color": "0f0f0f",
+      "dominant_color": "0f0f0f",
+      "short_screenshots": [
+        {
+          "id": -1,
+          "image": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg"
+        },
+        {
+          "id": 4307780,
+          "image": "https://media.rawg.io/media/screenshots/3f3/3f3de84c57189243164a050f7271fb01.jpg"
+        },
+        {
+          "id": 4307781,
+          "image": "https://media.rawg.io/media/screenshots/621/621936976214d8ee85cdceda70065541.jpg"
+        },
+        {
+          "id": 4307782,
+          "image": "https://media.rawg.io/media/screenshots/3c6/3c6655e5fa82e245a9f0be20d8d7ac89.jpg"
+        }
+      ],
+      "parent_platforms": [
+        {
+          "platform": {
+            "id": 1,
+            "name": "PC",
+            "slug": "pc"
+          }
+        },
+        {
+          "platform": {
+            "id": 2,
+            "name": "PlayStation",
+            "slug": "playstation"
+          }
+        },
+        {
+          "platform": {
+            "id": 3,
+            "name": "Xbox",
+            "slug": "xbox"
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": 83,
+          "name": "Platformer",
+          "slug": "platformer"
+        }
+      ]
+    }
+  ],
+  "user_platforms": false
+}
