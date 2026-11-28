@@ -7,7 +7,7 @@ interface ProfileRepository {
     fun observeProfile(): Flow<UserProfile?>
     suspend fun createProfile(username: String)
 
-    suspend fun changeUsername(name: String)
+    suspend fun changeUsername(username: String)
 
     // genre
     suspend fun addFavoriteGenre(genreId: Int)
