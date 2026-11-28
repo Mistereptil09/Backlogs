@@ -6,6 +6,7 @@ import com.esgi_4al1_grp_9.backlogs.data.local.entities.GameDeveloperEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.GameEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.GameGenreEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.GamePlatformEntity
+import com.esgi_4al1_grp_9.backlogs.domain.model.Game
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.Transient
@@ -66,6 +67,22 @@ data class GameDto(
         metacriticScore = metacritic,
         description = descriptionRaw,
         cachedAt = cachedAt
+    )
+
+    /** For showing API results directly, without reading them back from the database. */
+    fun toDomain() = Game(
+        id = id,
+        name = name,
+        imageUrl = imageUrl,
+        releaseDate = releaseEpochDay?.let(LocalDate::ofEpochDay),
+        tba = tba,
+        rating = rating,
+        ratingsCount = ratingsCount,
+        metacriticScore = metacritic,
+        genres = genres.map { it.toDomain() },
+        platforms = platforms.map { it.platform.toDomain() },
+        description = descriptionRaw,
+        developers = developers.map { it.name }
     )
 
     fun genreLinks() = genres.map { GameGenreEntity(gameId = id, genreId = it.id) }
