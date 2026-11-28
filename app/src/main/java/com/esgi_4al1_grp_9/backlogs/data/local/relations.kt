@@ -3,6 +3,7 @@ package com.esgi_4al1_grp_9.backlogs.data.local
 import androidx.room.Embedded
 import androidx.room.Junction
 import androidx.room.Relation
+import com.esgi_4al1_grp_9.backlogs.data.local.entities.BacklogEntryEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.DeveloperEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.GameDeveloperEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.GameEntity
@@ -10,6 +11,7 @@ import com.esgi_4al1_grp_9.backlogs.data.local.entities.GameGenreEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.GamePlatformEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.GenreEntity
 import com.esgi_4al1_grp_9.backlogs.data.local.entities.PlatformEntity
+import com.esgi_4al1_grp_9.backlogs.domain.model.BacklogItem
 import com.esgi_4al1_grp_9.backlogs.domain.model.Game
 import java.time.LocalDate
 
@@ -65,4 +67,17 @@ data class GameWithRelations(
         developers = developers.map { it.toDomain() }
     )
     // we only get the game list
+}
+
+/** A backlog entry with its full game (genres, platforms, developers). */
+data class BacklogEntryWithGame(
+    @Embedded val entry: BacklogEntryEntity,
+    @Relation(
+        entity = GameEntity::class,
+        parentColumn = "gameId",
+        entityColumn = "id"
+    )
+    val game: GameWithRelations
+) {
+    fun toDomain(): BacklogItem = BacklogItem(game = game.toDomain(), entry = entry.toDomain())
 }
