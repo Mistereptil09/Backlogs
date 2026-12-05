@@ -22,6 +22,7 @@ import com.esgi_4al1_grp_9.backlogs.ui.home.HomeScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailViewModel
 import com.esgi_4al1_grp_9.backlogs.ui.search.SearchScreen
+import com.esgi_4al1_grp_9.backlogs.ui.stats.StatsScreen
 import com.esgi_4al1_grp_9.backlogs.ui.upcoming.UpcomingScreen
 
 @Composable
@@ -64,9 +65,7 @@ fun BacklogsNavHost() {
                 TabScreen(MainTab.UPCOMING, openProfile) { UpcomingScreen(onOpenGame = openGame) }
             }
             composable(Destinations.STATS) {
-                TabScreen(MainTab.STATS, openProfile) {
-                    Text("Statistiques")
-                }
+                TabScreen(MainTab.STATS, openProfile) { StatsScreen() }
             }
             composable(Destinations.PROFILE) {
                 PushedScreen(title = "Profil", onBack = goBack) {
