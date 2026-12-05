@@ -23,6 +23,9 @@ object RawgApiFactory {
             }
             .connectTimeout(15, TimeUnit.SECONDS)
             .readTimeout(15, TimeUnit.SECONDS)
+            // Caps the whole call, DNS lookup included (connect/read timeouts don't cover DNS),
+            // so a dead network fails as an IOException instead of hanging
+            .callTimeout(20, TimeUnit.SECONDS)
             .build()
 
         return Retrofit.Builder()

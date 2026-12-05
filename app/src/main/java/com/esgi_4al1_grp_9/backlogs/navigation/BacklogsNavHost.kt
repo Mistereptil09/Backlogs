@@ -17,6 +17,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.esgi_4al1_grp_9.backlogs.ui.components.BacklogsTopBar
 import com.esgi_4al1_grp_9.backlogs.ui.components.BacklogsBottomBar
+import com.esgi_4al1_grp_9.backlogs.ui.home.HomeScreen
 
 @Composable
 fun BacklogsNavHost() {
@@ -47,7 +48,7 @@ fun BacklogsNavHost() {
             modifier = Modifier.padding(innerPadding),
         ) {
             composable(Destinations.HOME) {
-                TabScreen(MainTab.HOME, openProfile) { Text("Accueil") }
+                TabScreen(MainTab.HOME, openProfile) { HomeScreen(onOpenGame = openGame) }
             }
             composable(Destinations.SEARCH) {
                 TabScreen(MainTab.SEARCH, openProfile) { Text("Rechercher") }
