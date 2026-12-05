@@ -4,7 +4,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
@@ -21,6 +20,7 @@ import com.esgi_4al1_grp_9.backlogs.ui.components.BacklogsBottomBar
 import com.esgi_4al1_grp_9.backlogs.ui.home.HomeScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailViewModel
+import com.esgi_4al1_grp_9.backlogs.ui.profile.ProfileScreen
 import com.esgi_4al1_grp_9.backlogs.ui.search.SearchScreen
 import com.esgi_4al1_grp_9.backlogs.ui.stats.StatsScreen
 import com.esgi_4al1_grp_9.backlogs.ui.upcoming.UpcomingScreen
@@ -68,9 +68,7 @@ fun BacklogsNavHost() {
                 TabScreen(MainTab.STATS, openProfile) { StatsScreen() }
             }
             composable(Destinations.PROFILE) {
-                PushedScreen(title = "Profil", onBack = goBack) {
-                    Text("Profil")
-                }
+                PushedScreen(title = "Profil", onBack = goBack) { ProfileScreen() }
             }
             composable(
                 route = Destinations.GAME_DETAIL,

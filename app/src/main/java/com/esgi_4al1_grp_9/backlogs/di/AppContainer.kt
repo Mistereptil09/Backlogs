@@ -8,9 +8,11 @@ import com.esgi_4al1_grp_9.backlogs.data.remote.RawgApiFactory
 import com.esgi_4al1_grp_9.backlogs.data.repositories.BacklogRepositoryImpl
 import com.esgi_4al1_grp_9.backlogs.data.repositories.GameRepositoryImpl
 import com.esgi_4al1_grp_9.backlogs.data.repositories.ProfileRepositoryImpl
+import com.esgi_4al1_grp_9.backlogs.data.repositories.SettingsRepositoryImpl
 import com.esgi_4al1_grp_9.backlogs.domain.repositories.BacklogRepository
 import com.esgi_4al1_grp_9.backlogs.domain.repositories.GameRepository
 import com.esgi_4al1_grp_9.backlogs.domain.repositories.ProfileRepository
+import com.esgi_4al1_grp_9.backlogs.domain.repositories.SettingsRepository
 
 /**
  * Creates the app's shared objects.
@@ -31,4 +33,7 @@ class AppContainer(context: Context) {
 
     val profileRepository: ProfileRepository =
         ProfileRepositoryImpl(database.profileDao(), database.gameDao())
+
+    val settingsRepository: SettingsRepository =
+        SettingsRepositoryImpl(context)
 }
