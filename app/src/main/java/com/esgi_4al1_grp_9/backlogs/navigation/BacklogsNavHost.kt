@@ -20,6 +20,7 @@ import com.esgi_4al1_grp_9.backlogs.ui.components.BacklogsBottomBar
 import com.esgi_4al1_grp_9.backlogs.ui.home.HomeScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailViewModel
+import com.esgi_4al1_grp_9.backlogs.ui.search.SearchScreen
 
 @Composable
 fun BacklogsNavHost() {
@@ -53,7 +54,7 @@ fun BacklogsNavHost() {
                 TabScreen(MainTab.HOME, openProfile) { HomeScreen(onOpenGame = openGame) }
             }
             composable(Destinations.SEARCH) {
-                TabScreen(MainTab.SEARCH, openProfile) { Text("Rechercher") }
+                TabScreen(MainTab.SEARCH, openProfile) { SearchScreen(onOpenGame = openGame) }
             }
             composable(Destinations.BACKLOG) {
                 TabScreen(MainTab.BACKLOG, openProfile) {
