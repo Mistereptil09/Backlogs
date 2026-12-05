@@ -21,12 +21,12 @@ import com.esgi_4al1_grp_9.backlogs.ui.home.HomeScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailViewModel
 import com.esgi_4al1_grp_9.backlogs.ui.search.SearchScreen
+import com.esgi_4al1_grp_9.backlogs.ui.upcoming.UpcomingScreen
 
 @Composable
 fun BacklogsNavHost() {
     val navController = rememberNavController()
     val backStackEntry by navController.currentBackStackEntryAsState()
-    // Bottom bar only on the 5 main tabs; Détail and Profil are pushed screens without it.
     val currentTab = MainTab.fromRoute(backStackEntry?.destination?.route)
 
     val openGame: (Int) -> Unit = { gameId -> navController.navigate(Destinations.gameDetail(gameId)) }
@@ -62,9 +62,7 @@ fun BacklogsNavHost() {
                 }
             }
             composable(Destinations.UPCOMING) {
-                TabScreen(MainTab.UPCOMING, openProfile) {
-                    Text("Sorties à venir")
-                }
+                TabScreen(MainTab.UPCOMING, openProfile) { UpcomingScreen(onOpenGame = openGame) }
             }
             composable(Destinations.STATS) {
                 TabScreen(MainTab.STATS, openProfile) {
@@ -80,7 +78,6 @@ fun BacklogsNavHost() {
                 route = Destinations.GAME_DETAIL,
                 arguments = listOf(navArgument(GameDetailViewModel.GAME_ID_ARG) { type = NavType.IntType }),
             ) {
-                // The ViewModel reads gameId from the back stack entry's SavedStateHandle
                 PushedScreen(title = "Détail", onBack = goBack) { GameDetailScreen() }
             }
         }

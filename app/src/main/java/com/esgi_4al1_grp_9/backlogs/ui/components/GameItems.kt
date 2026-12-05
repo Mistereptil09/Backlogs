@@ -26,14 +26,12 @@ import com.esgi_4al1_grp_9.backlogs.domain.model.Genre
 import com.esgi_4al1_grp_9.backlogs.domain.model.Platform
 import com.esgi_4al1_grp_9.backlogs.ui.theme.BacklogsTheme
 
-/** "Genre · Plateforme" line from the mockups: first genre, first two platforms. */
 fun Game.genrePlatformLine(): String =
     listOfNotNull(
         genres.firstOrNull()?.name,
         platforms.take(2).joinToString(", ") { it.name }.ifEmpty { null },
     ).joinToString(" · ")
 
-/** Game image on a grey placeholder (shown while loading, or when the game has no image). */
 @Composable
 fun GameImage(imageUrl: String?, modifier: Modifier = Modifier) {
     AsyncImage(
@@ -46,9 +44,14 @@ fun GameImage(imageUrl: String?, modifier: Modifier = Modifier) {
     )
 }
 
-/** List row: thumbnail, title, "Genre · Plateforme". Used by Accueil, Recherche, Sorties. */
+
 @Composable
-fun GameRow(game: Game, onClick: () -> Unit, modifier: Modifier = Modifier) {
+fun GameRow(
+    game: Game,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    leading: @Composable () -> Unit = { GameImage(game.imageUrl, Modifier.size(48.dp)) },
+) {
     Row(
         modifier = modifier
             .fillMaxWidth()
@@ -56,7 +59,7 @@ fun GameRow(game: Game, onClick: () -> Unit, modifier: Modifier = Modifier) {
             .padding(vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        GameImage(game.imageUrl, Modifier.size(48.dp))
+        leading()
         Spacer(Modifier.width(12.dp))
         Column(Modifier.weight(1f)) {
             Text(
