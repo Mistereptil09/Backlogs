@@ -18,6 +18,8 @@ import androidx.navigation.navArgument
 import com.esgi_4al1_grp_9.backlogs.ui.components.BacklogsTopBar
 import com.esgi_4al1_grp_9.backlogs.ui.components.BacklogsBottomBar
 import com.esgi_4al1_grp_9.backlogs.ui.home.HomeScreen
+import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailScreen
+import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailViewModel
 
 @Composable
 fun BacklogsNavHost() {
@@ -75,10 +77,10 @@ fun BacklogsNavHost() {
             }
             composable(
                 route = Destinations.GAME_DETAIL,
-                arguments = listOf(navArgument("gameId") { type = NavType.IntType }),
+                arguments = listOf(navArgument(GameDetailViewModel.GAME_ID_ARG) { type = NavType.IntType }),
             ) {
                 // The ViewModel reads gameId from the back stack entry's SavedStateHandle
-                PushedScreen(title = "Détail", onBack = goBack) { Text("Détail") }
+                PushedScreen(title = "Détail", onBack = goBack) { GameDetailScreen() }
             }
         }
     }
