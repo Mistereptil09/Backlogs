@@ -1,7 +1,9 @@
 package com.esgi_4al1_grp_9.backlogs.navigation
 
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
@@ -50,7 +52,10 @@ fun BacklogsNavHost() {
         NavHost(
             navController = navController,
             startDestination = Destinations.HOME,
-            modifier = Modifier.padding(innerPadding),
+            modifier = Modifier
+                .padding(innerPadding)
+                .consumeWindowInsets(innerPadding)
+                .imePadding(),
         ) {
             composable(Destinations.HOME) {
                 TabScreen(MainTab.HOME, openProfile) { HomeScreen(onOpenGame = openGame) }
