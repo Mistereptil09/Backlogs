@@ -15,6 +15,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.esgi_4al1_grp_9.backlogs.ui.backlog.BacklogScreen
 import com.esgi_4al1_grp_9.backlogs.ui.components.BacklogsTopBar
 import com.esgi_4al1_grp_9.backlogs.ui.components.BacklogsBottomBar
 import com.esgi_4al1_grp_9.backlogs.ui.home.HomeScreen
@@ -57,9 +58,7 @@ fun BacklogsNavHost() {
                 TabScreen(MainTab.SEARCH, openProfile) { SearchScreen(onOpenGame = openGame) }
             }
             composable(Destinations.BACKLOG) {
-                TabScreen(MainTab.BACKLOG, openProfile) {
-                    Text("Backlog")
-                }
+                TabScreen(MainTab.BACKLOG, openProfile) { BacklogScreen(onOpenGame = openGame) }
             }
             composable(Destinations.UPCOMING) {
                 TabScreen(MainTab.UPCOMING, openProfile) { UpcomingScreen(onOpenGame = openGame) }
