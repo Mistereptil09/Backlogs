@@ -55,6 +55,16 @@ class SteamRepositoryImpl(
         }
     }
 
+    override suspend fun hasAllAchievements(appId: Int): Boolean {
+        val steamId = account.value?.steamId ?: return false
+        try {
+            val achievements = api.getPlayerAchievements(steamId, appId).playerstats.achievements
+            return achievements.isNotEmpty() && achievements.all { it.achieved == 1 }
+        } catch (e: Exception) {
+            return false   // no network, or a game without achievements (HTTP 400)
+        }
+    }
+
     override fun logout() {
         prefs.edit().clear().apply()
         account.value = null
