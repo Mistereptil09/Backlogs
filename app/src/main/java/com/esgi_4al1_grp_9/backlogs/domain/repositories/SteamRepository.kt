@@ -10,5 +10,6 @@ interface SteamRepository {
     suspend fun login(params: Map<String, String>): SteamAccount?
     suspend fun refreshProfile()
     suspend fun getOwnedGames(): List<SteamGame>?
+    suspend fun hasAllAchievements(appId: Int): Boolean
     fun logout()
 }

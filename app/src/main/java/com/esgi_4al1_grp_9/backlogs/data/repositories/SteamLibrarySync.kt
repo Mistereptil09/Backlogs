@@ -13,6 +13,7 @@ data class SteamSyncResult(
     val alreadyInBacklog: Int,  // skipped: already there
     val notFound: Int,          // no game with the same name on RAWG
     val movedToInProgress: Int, // played on Steam: moved from "to do" to "in progress"
+    val movedToDone: Int,       // every achievement unlocked: moved to "done"
 )
 
 /**
@@ -40,19 +41,22 @@ class SteamLibrarySync(
 
         // 1. Add the missing games
         val outcomes = mutableListOf<Outcome>()
-        val playedIds = mutableSetOf<Int>()
+        val playedGames = mutableMapOf<Int, Int>()   // RAWG id -> Steam appid, for the played games
         for ((index, steamGame) in steamGames.withIndex()) {
             onProgress(index, steamGames.size)
             val result = addIfMissing(steamGame.name, idsByName)
             outcomes.add(result.outcome)
             if (result.gameId != null && steamGame.playtimeMinutes > 0) {
-                playedIds.add(result.gameId)
+                playedGames[result.gameId] = steamGame.appId
             }
         }
         onProgress(steamGames.size, steamGames.size)
 
         // 2. Sort them
-        val moved = moveToInProgress(playedIds)
+        val moved = moveToInProgress(playedGames.keys)
+
+        // 3. Every achievement unlocked: the game is finished
+        val finished = moveFinishedToDone(playedGames, onProgress)
 
         return SteamSyncResult(
             steamGames = steamGames.size,
@@ -60,6 +64,7 @@ class SteamLibrarySync(
             alreadyInBacklog = outcomes.count { it == Outcome.ALREADY_IN_BACKLOG },
             notFound = outcomes.count { it == Outcome.NOT_FOUND },
             movedToInProgress = moved,
+            movedToDone = finished,
         )
     }
 
@@ -91,6 +96,28 @@ class SteamLibrarySync(
             backlog.updateStatus(item.game.id, GameStatus.IN_PROGRESS)
         }
         return toMove.size
+    }
+
+    private suspend fun moveFinishedToDone(
+        playedGames: Map<Int, Int>,
+        onProgress: (done: Int, total: Int) -> Unit,
+    ): Int {
+        val toCheck = backlog.observeBacklog().first().filter {
+            val status = it.entry.status
+            (status == GameStatus.TODO || status == GameStatus.IN_PROGRESS) && it.game.id in playedGames
+        }
+
+        var moved = 0
+        for ((index, item) in toCheck.withIndex()) {
+            onProgress(index, toCheck.size)
+            val appId = playedGames.getValue(item.game.id)
+            if (steam.hasAllAchievements(appId)) {
+                backlog.updateStatus(item.game.id, GameStatus.DONE)
+                moved++
+            }
+        }
+        onProgress(toCheck.size, toCheck.size)
+        return moved
     }
 
     /**
