@@ -7,6 +7,7 @@ object Destinations {
     const val UPCOMING = "upcoming"
     const val STATS = "stats"
     const val PROFILE = "profile"
+    const val STEAM_LOGIN = "steam/login"
     const val GAME_DETAIL = "game/{gameId}"
 
     fun gameDetail(gameId: Int) = "game/$gameId"
