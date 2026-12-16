@@ -111,8 +111,7 @@ class ProfileViewModel(
             steamMessage.value = when {
                 result == null -> "Impossible de lire ta bibliothèque Steam. Vérifie ta connexion."
                 result.steamGames == 0 ->
-                    "Aucun jeu trouvé. Ta bibliothèque Steam est peut-être privée : " +
-                        "mets « Détails des jeux » en public dans tes paramètres de confidentialité Steam."
+                    "Aucun jeu trouvé. Ta bibliothèque Steam est peut-être privée"
                 else ->
                     "Synchronisation terminée : ${result.added} jeux ajoutés, " +
                         "${result.alreadyInBacklog} déjà dans le backlog, ${result.notFound} introuvables."

@@ -49,7 +49,7 @@ class SteamRepositoryImpl(
         val steamId = account.value?.steamId ?: return null
         try {
             val games = api.getOwnedGames(steamId).response.games
-            return games.map { SteamGame(it.appId, it.name) }
+            return games.map { SteamGame(it.appId, it.name, it.playtimeMinutes) }
         } catch (e: Exception) {
             return null
         }

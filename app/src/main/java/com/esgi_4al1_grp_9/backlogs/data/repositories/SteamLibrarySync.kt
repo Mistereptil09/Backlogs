@@ -12,13 +12,12 @@ data class SteamSyncResult(
     val added: Int,             // added to the backlog
     val alreadyInBacklog: Int,  // skipped: already there
     val notFound: Int,          // no game with the same name on RAWG
+    val movedToInProgress: Int, // played on Steam: moved from "to do" to "in progress"
 )
 
 /**
  * Adds every Steam game that isn't in the backlog yet.
- *
  * The backlog only holds RAWG games, so each Steam game is searched on RAWG by its name.
- * Games already in the backlog are skipped and never changed, so syncing again only adds new games.
  */
 class SteamLibrarySync(
     private val steam: SteamRepository,
@@ -28,44 +27,70 @@ class SteamLibrarySync(
 
     private enum class Outcome { ADDED, ALREADY_IN_BACKLOG, NOT_FOUND }
 
+    /** What happened to one Steam game, and its RAWG id when there is one. */
+    private class GameSync(val outcome: Outcome, val gameId: Int? = null)
+
     suspend fun sync(onProgress: (done: Int, total: Int) -> Unit): SteamSyncResult? {
         val steamGames = steam.getOwnedGames() ?: return null
 
-        // What's already in the backlog, by RAWG id and by name. Both grow as games are added.
-        val backlogGames = backlog.observeBacklog().first().map { it.game }
-        val ids = backlogGames.map { it.id }.toMutableSet()
-        val names = backlogGames.map { simplifyName(it.name) }.toMutableSet()
+        // What's already in the backlog: RAWG id of each game, by name. Grows as games are added.
+        val idsByName = backlog.observeBacklog().first()
+            .associate { simplifyName(it.game.name) to it.game.id }
+            .toMutableMap()
 
+        // 1. Add the missing games
         val outcomes = mutableListOf<Outcome>()
+        val playedIds = mutableSetOf<Int>()
         for ((index, steamGame) in steamGames.withIndex()) {
             onProgress(index, steamGames.size)
-            outcomes.add(addIfMissing(steamGame.name, ids, names))
+            val result = addIfMissing(steamGame.name, idsByName)
+            outcomes.add(result.outcome)
+            if (result.gameId != null && steamGame.playtimeMinutes > 0) {
+                playedIds.add(result.gameId)
+            }
         }
         onProgress(steamGames.size, steamGames.size)
+
+        // 2. Sort them
+        val moved = moveToInProgress(playedIds)
 
         return SteamSyncResult(
             steamGames = steamGames.size,
             added = outcomes.count { it == Outcome.ADDED },
             alreadyInBacklog = outcomes.count { it == Outcome.ALREADY_IN_BACKLOG },
             notFound = outcomes.count { it == Outcome.NOT_FOUND },
+            movedToInProgress = moved,
         )
     }
 
-    private suspend fun addIfMissing(steamName: String, ids: MutableSet<Int>, names: MutableSet<String>): Outcome {
+    private suspend fun addIfMissing(steamName: String, idsByName: MutableMap<String, Int>): GameSync {
         val name = simplifyName(steamName)
 
         // Dedup based on name to avoid an api call
-        if (name in names) return Outcome.ALREADY_IN_BACKLOG
+        val idInBacklog = idsByName[name]
+        if (idInBacklog != null) return GameSync(Outcome.ALREADY_IN_BACKLOG, idInBacklog)
 
-        val game = findOnRawg(steamName) ?: return Outcome.NOT_FOUND
+        val game = findOnRawg(steamName) ?: return GameSync(Outcome.NOT_FOUND)
 
         // Already in the backlog
-        if (game.id in ids) return Outcome.ALREADY_IN_BACKLOG
+        if (game.id in idsByName.values) return GameSync(Outcome.ALREADY_IN_BACKLOG, game.id)
 
         backlog.addToBacklog(game.id, GameStatus.TODO)
-        ids.add(game.id)
-        names.add(name)
-        return Outcome.ADDED
+        idsByName[name] = game.id
+        return GameSync(Outcome.ADDED, game.id)
+    }
+
+    /**
+     * Moves the given games from "to do" to "in progress". Games with another status stay as they are.
+     * Returns how many games were moved.
+     */
+    private suspend fun moveToInProgress(gameIds: Set<Int>): Int {
+        val toMove = backlog.observeBacklog().first()
+            .filter { it.entry.status == GameStatus.TODO && it.game.id in gameIds }
+        for (item in toMove) {
+            backlog.updateStatus(item.game.id, GameStatus.IN_PROGRESS)
+        }
+        return toMove.size
     }
 
     /**
@@ -78,11 +103,6 @@ class SteamLibrarySync(
     }
 }
 
-/**
- * Name used to compare games: lowercase, letters, digits and single spaces only.
- * "Tom Clancy's Rainbow Six® Siege" and "Tom Clancy's Rainbow Six Siege"
- * both become "tom clancys rainbow six siege".
- */
 private fun simplifyName(name: String): String =
     name.lowercase()
         .filter { it.isLetterOrDigit() || it == ' ' }
