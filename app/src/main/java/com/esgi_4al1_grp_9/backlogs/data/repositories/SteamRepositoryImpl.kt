@@ -5,6 +5,7 @@ import com.esgi_4al1_grp_9.backlogs.data.remote.steam.SteamApi
 import com.esgi_4al1_grp_9.backlogs.data.remote.steam.SteamOpenId
 import com.esgi_4al1_grp_9.backlogs.data.remote.steam.SteamOpenIdVerifier
 import com.esgi_4al1_grp_9.backlogs.domain.model.SteamAccount
+import com.esgi_4al1_grp_9.backlogs.domain.model.SteamGame
 import com.esgi_4al1_grp_9.backlogs.domain.repositories.SteamRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -41,6 +42,16 @@ class SteamRepositoryImpl(
             saveAccount(SteamAccount(steamId, players[0].name, players[0].avatarUrl))
         } catch (e: Exception) {
             // No network: keep the name and avatar we already have
+        }
+    }
+
+    override suspend fun getOwnedGames(): List<SteamGame>? {
+        val steamId = account.value?.steamId ?: return null
+        try {
+            val games = api.getOwnedGames(steamId).response.games
+            return games.map { SteamGame(it.appId, it.name) }
+        } catch (e: Exception) {
+            return null
         }
     }
 

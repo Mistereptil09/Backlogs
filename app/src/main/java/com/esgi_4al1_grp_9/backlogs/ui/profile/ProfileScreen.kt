@@ -70,6 +70,7 @@ fun ProfileScreen(
             CookieManager.getInstance().removeAllCookies(null)
             viewModel.steamLogout()
         },
+        onSteamSync = viewModel::syncSteamLibrary,
         modifier = modifier,
     )
 }
@@ -92,6 +93,7 @@ private fun ProfileContent(
     onThemeChange: (ThemeMode) -> Unit,
     onSteamLogin: () -> Unit,
     onSteamUnlink: () -> Unit,
+    onSteamSync: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     if (state.loading) {
@@ -131,9 +133,10 @@ private fun ProfileContent(
         Spacer(Modifier.height(24.dp))
         SteamSection(
             account = state.steamAccount,
-            loginFailed = state.steamLoginFailed,
+            message = state.steamMessage,
             onLogin = onSteamLogin,
             onUnlink = onSteamUnlink,
+            onSync = onSteamSync,
         )
         Spacer(Modifier.height(16.dp))
     }
@@ -212,9 +215,10 @@ private fun InfoRow(label: String, value: String, onClick: (() -> Unit)? = null)
 @Composable
 private fun SteamSection(
     account: SteamAccount?,
-    loginFailed: Boolean,
+    message: String?,
     onLogin: () -> Unit,
     onUnlink: () -> Unit,
+    onSync: () -> Unit,
 ) {
     Column {
         Text("Compte Steam", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
@@ -224,6 +228,14 @@ private fun SteamSection(
                 InfoRow("Compte", account.name)
             }
             InfoRow("SteamID", account.steamId)
+            Spacer(Modifier.height(8.dp))
+            OutlinedButton(
+                onClick = onSync,
+                shape = MaterialTheme.shapes.extraSmall,
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Text("Synchroniser avec Steam")
+            }
             TextButton(onClick = onUnlink) { Text("Délier") }
         } else {
             OutlinedButton(
@@ -233,14 +245,13 @@ private fun SteamSection(
             ) {
                 Text("Se connecter avec Steam")
             }
-            if (loginFailed) {
-                Text(
-                    "La connexion Steam a échoué. Réessaie.",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.error,
-                    modifier = Modifier.padding(top = 8.dp),
-                )
-            }
+        }
+        if (message != null) {
+            Text(
+                message,
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.padding(top = 8.dp),
+            )
         }
     }
 }
@@ -298,13 +309,13 @@ private fun ThemeDialog(selected: ThemeMode, onSelect: (ThemeMode) -> Unit, onDi
 
 private fun previewState(
     steamAccount: SteamAccount? = null,
-    steamLoginFailed: Boolean = false,
+    steamMessage: String? = null,
 ) = ProfileUiState(
     loading = false,
     profile = UserProfile("Pseudo", LocalDate.of(2026, 12, 1)),
     backlogCount = 12,
     steamAccount = steamAccount,
-    steamLoginFailed = steamLoginFailed,
+    steamMessage = steamMessage,
 )
 
 @Composable
@@ -316,6 +327,7 @@ private fun ProfilePreviewContent(state: ProfileUiState) {
             onThemeChange = {},
             onSteamLogin = {},
             onSteamUnlink = {},
+            onSteamSync = {},
         )
     }
 }
@@ -328,9 +340,13 @@ private fun ProfilePreview() = ProfilePreviewContent(previewState())
 @Composable
 // Previews can't load pictures from the network: the avatar shows the initial
 private fun ProfileSteamLinkedPreview() = ProfilePreviewContent(
-    previewState(steamAccount = SteamAccount("76561198012345678", "Pseudo Steam", "https://example.com/a.jpg"))
+    previewState(
+        steamAccount = SteamAccount("76561198012345678", "Pseudo Steam", "https://example.com/a.jpg"),
+        steamMessage = "Synchronisation : 12 / 150 jeux. Reste sur cette page.",
+    )
 )
 
 @Preview(showBackground = true)
 @Composable
-private fun ProfileSteamErrorPreview() = ProfilePreviewContent(previewState(steamLoginFailed = true))
+private fun ProfileSteamErrorPreview() =
+    ProfilePreviewContent(previewState(steamMessage = "La connexion Steam a échoué. Réessaie."))
