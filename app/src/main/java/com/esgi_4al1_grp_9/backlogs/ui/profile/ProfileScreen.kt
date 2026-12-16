@@ -1,5 +1,6 @@
 package com.esgi_4al1_grp_9.backlogs.ui.profile
 
+import android.webkit.CookieManager
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
@@ -34,6 +35,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -41,6 +44,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import coil3.compose.AsyncImage
+import com.esgi_4al1_grp_9.backlogs.domain.model.SteamAccount
 import com.esgi_4al1_grp_9.backlogs.domain.model.ThemeMode
 import com.esgi_4al1_grp_9.backlogs.domain.model.UserProfile
 import com.esgi_4al1_grp_9.backlogs.ui.theme.BacklogsTheme
@@ -50,11 +55,23 @@ import java.util.Locale
 
 @Composable
 fun ProfileScreen(
+    onOpenSteamLogin: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: ProfileViewModel = viewModel(factory = ProfileViewModel.Factory),
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
-    ProfileContent(state, viewModel::saveUsername, viewModel::setThemeMode, modifier)
+    ProfileContent(
+        state = state,
+        onSaveUsername = viewModel::saveUsername,
+        onThemeChange = viewModel::setThemeMode,
+        onSteamLogin = onOpenSteamLogin,
+        onSteamUnlink = {
+            // Also log out of Steam in the WebView, or the next login reuses the same account
+            CookieManager.getInstance().removeAllCookies(null)
+            viewModel.steamLogout()
+        },
+        modifier = modifier,
+    )
 }
 
 private enum class ProfileDialog { USERNAME, THEME }
@@ -73,6 +90,8 @@ private fun ProfileContent(
     state: ProfileUiState,
     onSaveUsername: (String) -> Unit,
     onThemeChange: (ThemeMode) -> Unit,
+    onSteamLogin: () -> Unit,
+    onSteamUnlink: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     if (state.loading) {
@@ -89,7 +108,7 @@ private fun ProfileContent(
             .padding(16.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Avatar(profile?.username)
+            Avatar(profile?.username, state.steamAccount?.avatarUrl)
             Spacer(Modifier.width(16.dp))
             Text(
                 profile?.username ?: "Pas encore de pseudo",
@@ -109,12 +128,14 @@ private fun ProfileContent(
         ) {
             Text(if (profile == null) "Choisir un pseudo" else "Modifier le pseudo")
         }
-        Spacer(Modifier.height(16.dp))
-        Text(
-            "Compte local, enregistré sur l'appareil. Aucune connexion.",
-            style = MaterialTheme.typography.bodySmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        Spacer(Modifier.height(24.dp))
+        SteamSection(
+            account = state.steamAccount,
+            loginFailed = state.steamLoginFailed,
+            onLogin = onSteamLogin,
+            onUnlink = onSteamUnlink,
         )
+        Spacer(Modifier.height(16.dp))
     }
 
     when (dialog) {
@@ -139,19 +160,29 @@ private fun ProfileContent(
 }
 
 @Composable
-private fun Avatar(username: String?) {
+private fun Avatar(username: String?, pictureUrl: String?) {
     Box(
         Modifier
             .size(56.dp)
-            .background(MaterialTheme.colorScheme.surfaceVariant, CircleShape),
+            .clip(CircleShape)
+            .background(MaterialTheme.colorScheme.surfaceVariant),
         contentAlignment = Alignment.Center,
     ) {
+        // The initial stays underneath: it shows while the picture loads, or if it fails to load
         val initial = username?.firstOrNull()?.uppercaseChar()
         if (initial != null) {
             Text(
                 initial.toString(),
                 style = MaterialTheme.typography.titleLarge,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        if (pictureUrl != null) {
+            AsyncImage(
+                model = pictureUrl,
+                contentDescription = "Avatar Steam",
+                contentScale = ContentScale.Crop,
+                modifier = Modifier.fillMaxSize(),
             )
         }
     }
@@ -175,6 +206,42 @@ private fun InfoRow(label: String, value: String, onClick: (() -> Unit)? = null)
             )
         }
         HorizontalDivider()
+    }
+}
+
+@Composable
+private fun SteamSection(
+    account: SteamAccount?,
+    loginFailed: Boolean,
+    onLogin: () -> Unit,
+    onUnlink: () -> Unit,
+) {
+    Column {
+        Text("Compte Steam", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(8.dp))
+        if (account != null) {
+            if (account.name != null) {
+                InfoRow("Compte", account.name)
+            }
+            InfoRow("SteamID", account.steamId)
+            TextButton(onClick = onUnlink) { Text("Délier") }
+        } else {
+            OutlinedButton(
+                onClick = onLogin,
+                shape = MaterialTheme.shapes.extraSmall,
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Text("Se connecter avec Steam")
+            }
+            if (loginFailed) {
+                Text(
+                    "La connexion Steam a échoué. Réessaie.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.error,
+                    modifier = Modifier.padding(top = 8.dp),
+                )
+            }
+        }
     }
 }
 
@@ -229,18 +296,41 @@ private fun ThemeDialog(selected: ThemeMode, onSelect: (ThemeMode) -> Unit, onDi
     )
 }
 
-@Preview(showBackground = true)
+private fun previewState(
+    steamAccount: SteamAccount? = null,
+    steamLoginFailed: Boolean = false,
+) = ProfileUiState(
+    loading = false,
+    profile = UserProfile("Pseudo", LocalDate.of(2026, 12, 1)),
+    backlogCount = 12,
+    steamAccount = steamAccount,
+    steamLoginFailed = steamLoginFailed,
+)
+
 @Composable
-private fun ProfilePreview() {
+private fun ProfilePreviewContent(state: ProfileUiState) {
     BacklogsTheme {
         ProfileContent(
-            state = ProfileUiState(
-                loading = false,
-                profile = UserProfile("Pseudo", LocalDate.of(2026, 12, 1)),
-                backlogCount = 12,
-            ),
+            state = state,
             onSaveUsername = {},
             onThemeChange = {},
+            onSteamLogin = {},
+            onSteamUnlink = {},
         )
     }
 }
+
+@Preview(showBackground = true)
+@Composable
+private fun ProfilePreview() = ProfilePreviewContent(previewState())
+
+@Preview(showBackground = true)
+@Composable
+// Previews can't load pictures from the network: the avatar shows the initial
+private fun ProfileSteamLinkedPreview() = ProfilePreviewContent(
+    previewState(steamAccount = SteamAccount("76561198012345678", "Pseudo Steam", "https://example.com/a.jpg"))
+)
+
+@Preview(showBackground = true)
+@Composable
+private fun ProfileSteamErrorPreview() = ProfilePreviewContent(previewState(steamLoginFailed = true))

@@ -8,7 +8,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
@@ -23,8 +25,10 @@ import com.esgi_4al1_grp_9.backlogs.ui.home.HomeScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailScreen
 import com.esgi_4al1_grp_9.backlogs.ui.detail.GameDetailViewModel
 import com.esgi_4al1_grp_9.backlogs.ui.profile.ProfileScreen
+import com.esgi_4al1_grp_9.backlogs.ui.profile.ProfileViewModel
 import com.esgi_4al1_grp_9.backlogs.ui.search.SearchScreen
 import com.esgi_4al1_grp_9.backlogs.ui.stats.StatsScreen
+import com.esgi_4al1_grp_9.backlogs.ui.steam.SteamLoginScreen
 import com.esgi_4al1_grp_9.backlogs.ui.upcoming.UpcomingScreen
 
 @Composable
@@ -73,7 +77,21 @@ fun BacklogsNavHost() {
                 TabScreen(MainTab.STATS, openProfile) { StatsScreen() }
             }
             composable(Destinations.PROFILE) {
-                PushedScreen(title = "Profil", onBack = goBack) { ProfileScreen() }
+                PushedScreen(title = "Profil", onBack = goBack) {
+                    ProfileScreen(onOpenSteamLogin = { navController.navigate(Destinations.STEAM_LOGIN) })
+                }
+            }
+            composable(Destinations.STEAM_LOGIN) {
+                // Get the ViewModel of the Profile screen (still open under this one),
+                // so the login result goes to the Profile screen
+                val profileEntry = remember(it) { navController.getBackStackEntry(Destinations.PROFILE) }
+                val profileViewModel: ProfileViewModel = viewModel(profileEntry, factory = ProfileViewModel.Factory)
+                PushedScreen(title = "Connexion Steam", onBack = goBack) {
+                    SteamLoginScreen(onCallback = { params ->
+                        profileViewModel.steamLogin(params)
+                        goBack()
+                    })
+                }
             }
             composable(
                 route = Destinations.GAME_DETAIL,

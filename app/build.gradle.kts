@@ -23,8 +23,8 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
-        // RAWG key from local.properties: RAWG_API_KEY=xxxx
         buildConfigField("String", "RAWG_API_KEY", "\"${localProperty("RAWG_API_KEY")}\"")
+        buildConfigField("String", "STEAM_API_KEY", "\"${localProperty("STEAM_API_KEY")}\"")
     }
 
     buildTypes {
