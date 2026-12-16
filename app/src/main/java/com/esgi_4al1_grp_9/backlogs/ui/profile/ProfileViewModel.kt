@@ -7,6 +7,7 @@ import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.esgi_4al1_grp_9.backlogs.BacklogsApplication
+import com.esgi_4al1_grp_9.backlogs.data.repositories.SteamLibrarySync
 import com.esgi_4al1_grp_9.backlogs.domain.model.SteamAccount
 import com.esgi_4al1_grp_9.backlogs.domain.model.ThemeMode
 import com.esgi_4al1_grp_9.backlogs.domain.model.UserProfile
@@ -29,7 +30,7 @@ data class ProfileUiState(
     val backlogCount: Int = 0,
     val themeMode: ThemeMode = ThemeMode.SYSTEM,
     val steamAccount: SteamAccount? = null,
-    val steamLoginFailed: Boolean = false,
+    val steamMessage: String? = null,
 )
 
 class ProfileViewModel(
@@ -37,9 +38,11 @@ class ProfileViewModel(
     backlog: BacklogRepository,
     private val settings: SettingsRepository,
     private val steam: SteamRepository,
+    private val steamSync: SteamLibrarySync,
 ) : ViewModel() {
 
-    private val steamLoginFailed = MutableStateFlow(false)
+    private val steamMessage = MutableStateFlow<String?>(null)
+    private var syncing = false
 
     val uiState: StateFlow<ProfileUiState> =
         combine(
@@ -47,15 +50,15 @@ class ProfileViewModel(
             backlog.observeBacklog().map { it.size },
             settings.themeMode,
             steam.account,
-            steamLoginFailed,
-        ) { profile, count, theme, steamAccount, loginFailed ->
+            steamMessage,
+        ) { profile, count, theme, steamAccount, message ->
             ProfileUiState(
                 loading = false,
                 profile = profile,
                 backlogCount = count,
                 themeMode = theme,
                 steamAccount = steamAccount,
-                steamLoginFailed = loginFailed,
+                steamMessage = message,
             )
         }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), ProfileUiState())
 
@@ -82,11 +85,11 @@ class ProfileViewModel(
 
     // Called by the Steam login screen. The Steam name becomes the username.
     fun steamLogin(params: Map<String, String>) {
-        steamLoginFailed.value = false
+        steamMessage.value = null
         viewModelScope.launch {
             val account = steam.login(params)
             if (account == null) {
-                steamLoginFailed.value = true
+                steamMessage.value = "La connexion Steam a échoué. Réessaie."
             } else if (account.name != null) {
                 setUsername(account.name.take(USERNAME_MAX_LENGTH))
             }
@@ -95,7 +98,27 @@ class ProfileViewModel(
 
     fun steamLogout() {
         steam.logout()
-        steamLoginFailed.value = false
+        steamMessage.value = null
+    }
+
+    fun syncSteamLibrary() {
+        if (syncing) return   // already running
+        syncing = true
+        viewModelScope.launch {
+            val result = steamSync.sync { done, total ->
+                steamMessage.value = "Synchronisation : $done / $total jeux. Reste sur cette page."
+            }
+            steamMessage.value = when {
+                result == null -> "Impossible de lire ta bibliothèque Steam. Vérifie ta connexion."
+                result.steamGames == 0 ->
+                    "Aucun jeu trouvé. Ta bibliothèque Steam est peut-être privée : " +
+                        "mets « Détails des jeux » en public dans tes paramètres de confidentialité Steam."
+                else ->
+                    "Synchronisation terminée : ${result.added} jeux ajoutés, " +
+                        "${result.alreadyInBacklog} déjà dans le backlog, ${result.notFound} introuvables."
+            }
+            syncing = false
+        }
     }
 
     companion object {
@@ -112,6 +135,7 @@ class ProfileViewModel(
                     container.backlogRepository,
                     container.settingsRepository,
                     container.steamRepository,
+                    container.steamLibrarySync,
                 )
             }
         }

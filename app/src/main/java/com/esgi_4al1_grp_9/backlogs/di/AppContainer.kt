@@ -11,6 +11,7 @@ import com.esgi_4al1_grp_9.backlogs.data.repositories.BacklogRepositoryImpl
 import com.esgi_4al1_grp_9.backlogs.data.repositories.GameRepositoryImpl
 import com.esgi_4al1_grp_9.backlogs.data.repositories.ProfileRepositoryImpl
 import com.esgi_4al1_grp_9.backlogs.data.repositories.SettingsRepositoryImpl
+import com.esgi_4al1_grp_9.backlogs.data.repositories.SteamLibrarySync
 import com.esgi_4al1_grp_9.backlogs.data.repositories.SteamRepositoryImpl
 import com.esgi_4al1_grp_9.backlogs.domain.repositories.BacklogRepository
 import com.esgi_4al1_grp_9.backlogs.domain.repositories.GameRepository
@@ -47,4 +48,7 @@ class AppContainer(context: Context) {
             SteamOpenIdVerifier(),
             SteamApiFactory.create(BuildConfig.STEAM_API_KEY),
         )
+
+    val steamLibrarySync =
+        SteamLibrarySync(steamRepository, gameRepository, backlogRepository)
 }
