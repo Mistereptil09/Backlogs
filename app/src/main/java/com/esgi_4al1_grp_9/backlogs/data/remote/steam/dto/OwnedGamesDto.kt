@@ -17,4 +17,5 @@ data class OwnedGamesDto(
 data class OwnedGameDto(
     @SerialName("appid") val appId: Int,
     val name: String = "",
+    @SerialName("playtime_forever") val playtimeMinutes: Int = 0,
 )
